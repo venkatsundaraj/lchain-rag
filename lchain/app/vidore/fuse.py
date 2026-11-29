@@ -1,36 +1,29 @@
 import json, sys
-from app.vidore.loader import RUNS
-from pathlib import Path
-from app.langchain.helpers.metrics import dedupe_keep_order
 from collections import defaultdict
-from app.vidore.retriever import score_run, save_run, print_report
-from app.vidore.loader import Catalog
+from app.vidore.loader import Catalog, RUNS, score_run, save_run, print_report
 
-K_RRF = 60
+def load(name):
+    return {r["query_id"]: r["ranked"]
+            for r in map(json.loads, (RUNS / f"{name}.jsonl").read_text().splitlines()) if r}
 
-def load(name:str):
-    return {r["query_id"]:dedupe_keep_order(r["ranked"]) for r in map(json.loads, (RUNS / f"{name}.jsonl").read_text().splitlines()) if r}
-
-def rrf(lists, k = K_RRF):
-    score = defaultdict(dict)
-    for i, cid in enumerate(list):
-        score[cid] += 1.0/1+i+k
-    return [cid for cid, _ in sorted(score.items(), key=lambda x: -x[1])]
+def rrf(lists, k=60):
+    score = defaultdict(float)
+    for ranked in lists:
+        for i, cid in enumerate(ranked):
+            score[cid] += 1 / (k + i + 1)
+    return sorted(score, key=score.get, reverse=True)
 
 if __name__ == "__main__":
-    names = sys.argv[:1]
-    # print(names)
+    names = sys.argv[1:]
+    assert len(names) >= 2, "give at least two run names"
     runs = [load(n) for n in names]
-    print(runs[:5])
-    qids = set.intersection(*(set(r) for r in runs))
-    print(qids[:5])
-    # rows = [{"query_id":q, "ranked":rrf([r[q] for r in runs])} for q in sorted(qids)]
-    # name = "rrf_" + "+".join(names)
-    # (RUNS / f"{name}.jsonl").write_text("\n".join(json.dumps(r) for r in rows))
+    qids = set(runs[0])
+    assert all(set(r) == qids for r in runs), "runs cover different queries"
 
-    # res = score_run(rows, Catalog.load(), config={"name": name, "retriever": "rrf", "inputs": names, "k_rrf": K_RRF})
-    # print_report(res); print("saved:", save_run(res, name))
+    rows = [{"query_id": q, "ranked": rrf([r[q] for r in runs])[:20]} for q in sorted(qids)]
 
-
-
-# python -m app.vidore.fuse v0_pypdf_chunks bm25_page
+    out = "rrf_" + "+".join(names)
+    (RUNS / f"{out}.jsonl").write_text("\n".join(json.dumps(r) for r in rows))
+    cat = Catalog.load()
+    res = score_run(rows, cat, config={"name": out, "retriever": "rrf", "sources": names, "k_rrf": 60})
+    print_report(res); print("saved:", save_run(res, out))

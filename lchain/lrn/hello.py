@@ -65,14 +65,14 @@ if __name__ == "__main__":
     # print(docs.column_names)
     # print([d for d in docs if "2024" in d["file_name"]][0])
 
-    from pathlib import Path
-    print(len(PdfReader(Path("~/Downloads/hello.pdf").expanduser()).pages))
+    # from pathlib import Path
+    # print(len(PdfReader(Path("~/Downloads/hello.pdf").expanduser()).pages))
 
 
-    cat = Catalog.load()
-    print(cat.corpus_id_of("posting_of_workers-KE0224850ENN.pdf", 3))              # expect a corpus_id string like "812"
-    print(cat.corpus_id_of("employment_and_social_developments_in_europe_2024-KEBD24002ENN.pdf", 75))  # expect the id for bench p70 → "126"
-    qid = "6"; print(cat.qrels[qid])                                                # gold ids for a query you scored 1.0 before
+    # cat = Catalog.load()
+    # print(cat.corpus_id_of("posting_of_workers-KE0224850ENN.pdf", 3))              # expect a corpus_id string like "812"
+    # print(cat.corpus_id_of("employment_and_social_developments_in_europe_2024-KEBD24002ENN.pdf", 75))  # expect the id for bench p70 → "126"
+    # qid = "6"; print(cat.qrels[qid])                                                # gold ids for a query you scored 1.0 before
 
     
     # 1. where is page 126's text in YOUR pdf?
@@ -90,5 +90,13 @@ if __name__ == "__main__":
     
     # print(item)
     # print(any([i for i in rows if i == 10] or [bool(j) for j in rows_v1]))
+
+    import json
+    a = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261129_094724_rerank_rrf_v0_pypdf_chunks+bm25_page.json"))["rows"]}
+    b = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261127_133306_colsmol_page.jsonl"))["rows"]}
+    win  = sum(b[q] > a[q] + 0.1 for q in a)
+    lose = sum(a[q] > b[q] + 0.1 for q in a)
+    both0 = sum(a[q] == 0 and b[q] == 0 for q in a)
+    print(f"visual wins {win}, text wins {lose}, both zero {both0}, of {len(a)}")
 
     

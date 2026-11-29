@@ -26,7 +26,7 @@ from app.langchain.helpers.metrics import dedupe_keep_order, first_hit_rank, rec
 DATA = Path("data/vidore_hr")
 REPO = "vidore/vidore_v3_hr"
 REV = "main" 
-RUNS = Path("vidore_runs")
+RUNS = Path("vidore_runs_V1")
 
 PDF_DIR = Path("data/pdfs")
 
@@ -146,13 +146,6 @@ def save_run(result: dict, name: str) -> Path:
     return p
  
 
-def save_run(result: dict, name: str) -> Path:
-    RUNS.mkdir(exist_ok=True)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    p = RUNS / f"{stamp}_{name}.json"
-    result["config"]["timestamp"] = datetime.now(timezone.utc).isoformat()
-    p.write_text(json.dumps(result, indent=2, ensure_ascii=False))
-    return p
 
 def print_report(result: dict, k: int = 10) -> None:
     a = result["aggregates"]

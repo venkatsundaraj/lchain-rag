@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "alembic>=1.20.1",
+    "colpali-engine>=0.3.18",
     "datasets>=5.1.0",
     "fastapi>=0.162.0",
     "huggingface-hub>=2.4.0",
@@ -20,6 +21,8 @@ dependencies = [
     "pydantic-settings>=2.16.2",
     "pymupdf>=2.1",
     "pypdf>=7.0.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
     "sqlalchemy>=2.1.8",
     "uvicorn>=0.54.0",
 ]

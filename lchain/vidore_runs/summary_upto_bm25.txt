@@ -1,0 +1,18 @@
+Right call, and it's the biggest clean win so far. Full ladder:
+
+run	nDCG@10	recall@10	MRR
+pages (vector)	0.497	0.555	0.605
+BM25 (pages)	0.493	0.550	0.604
+chunks (vector)	0.531	0.577	0.646
+RRF chunks + pages	0.518	0.578	0.630
+RRF chunks + BM25	0.557	0.616	0.666
+
+Three findings worth writing down:
+
+1. BM25 alone = 0.493, not 0.128. Nearly 4× the paper's number. English-only queries plus stopword removal is most of it. Keyword search on these reports is nearly as good as a $0.02 embedding model.
+
+2. Fusing the two vector runs lost to chunks alone (0.518 < 0.531). Yesterday's prediction was wrong. The strata looked complementary, but per query the two lists make the same mistakes — same embedder, same blind spots — so RRF just averaged in the weaker ranking. Complementary averages ≠ complementary errors.
+
+3. Fusing vector + BM25 gained everywhere. Extractive 0.58 → 0.60, numerical 0.60 → 0.59 (flat), charts 0.50 → 0.54, tables 0.49 → 0.51, n_gold_4+ 0.49 → 0.51, text_only 0.55 → 0.58. Different signal, different errors — that's when RRF pays. You're now above Jina-v4 text (0.528) and within 10 points of the paper's best text+reranker (0.665).
+
+Post line: "BM25 scored 0.49 where the paper reported 0.13. Fused with vectors: 0.557, +2.6 over vector alone. Fusing two vector indexes: −1.3. Hybrid works when the errors differ, not when the averages do."
