@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+
+# Large data assets (keep locally, not in git)
+lchain/data/vidore_hr/
+lchain/data/pdfs/
+*.pt
