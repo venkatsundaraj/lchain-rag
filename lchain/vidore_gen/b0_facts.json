@@ -1,0 +1,119 @@
+{
+  "_rules": [
+    "Facts come from the reference only, and only facts that answer the question (method notes and dates that are context are left out).",
+    "A list the question asks for is ONE fact; it counts as present only if every item is named.",
+    "Extra facts in the answer are ignored, unless they contradict a reference fact.",
+    "Contradiction = the answer states something the reference makes false, including naming an item outside a closed list."
+  ],
+  "85": [
+    "workers move out of declining sectors such as mining and quarrying",
+    "into growing sectors: renewable energy, construction, manufacturing",
+    "up-skilling and re-skilling needed, especially for low-skilled workers",
+    "substantial investment in education and training needed",
+    "policy support and social investment manage effects on employment, wages, working conditions"
+  ],
+  "96": [
+    "high union density",
+    "male-dominated workforce",
+    "older worker profile",
+    "low training participation",
+    "stable, well-paid jobs reduce the incentive to move",
+    "geographic barriers",
+    "skill mismatch with greener sectors"
+  ],
+  "275": ["more than 60% reject the idea"],
+  "1820": [
+    "27% of EU movers at risk of AROPE in 2022",
+    "19% of nationals",
+    "46% of TCNs",
+    "EU movers' rate fell 1.4 pp between 2017 and 2022",
+    "largest mover-national gaps: Spain, Italy, Slovenia, Cyprus, Austria, Finland",
+    "in Ireland and Portugal EU movers sometimes fare better than nationals"
+  ],
+  "56": [
+    "EU movers better integrated than TCNs",
+    "EU movers have higher employment rates",
+    "EU movers have better access to stable employment",
+    "both groups have a significant share of part-time and fixed-term contracts",
+    "TCNs more likely to work part-time",
+    "TCNs have the highest share of fixed-term contracts"
+  ],
+  "261": [
+    "caused by the introduction of the EU Portal for road transport posting declarations (mandatory from 2 Feb 2022)"
+  ],
+  "79": ["pre-primary/primary 34%", "secondary 36.8%", "tertiary 16.6%"],
+  "71": [
+    "outward mobility dipped in 2015 and rose again by 2019",
+    "younger workers more mobile and more active in training",
+    "energy-intensive industries more stable, fewer exits to inactivity or unemployment",
+    "mining declined steadily",
+    "construction, transport and renewables expanded"
+  ],
+  "234": ["42 (%) in 2022"],
+  "246": ["19% decline"],
+  "74": [
+    "nine of the 27 member states have ratified",
+    "list: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, Sweden"
+  ],
+  "25": [
+    "TCN inflows rose sharply in 2022, +133% vs 2021",
+    "impact especially visible in Central Europe",
+    "Poland a primary entry/transit country, hosting about 957,505 Ukrainians",
+    "Czechia net mobility swung from -24,000 (2021) to +202,000 (2022)",
+    "Western Europe also received many arrivals; Germany among the main destinations"
+  ],
+  "205": [
+    "list: Lithuania, Malta, Croatia, Slovak Republic, Germany, Slovenia, Sweden, Finland, Portugal, Spain, Austria, Latvia, Hungary, Belgium, Czechia, Luxembourg"
+  ],
+  "80": [
+    "Ukrainians are the predominant TCN group",
+    "largest group in Belgium, Lithuania, Netherlands, Austria",
+    "most postings originate from companies in Poland and Lithuania",
+    "Poland: 60% of cases are TCNs sent directly from a non-EU company",
+    "sectors: construction, manufacturing, IT, professional services, international road transport"
+  ],
+  "248": [
+    "Decade of Skills: collaboration between education and labour market actors",
+    "enhance labour market intelligence",
+    "explore a right to training for all",
+    "support fair hiring of third-country workers",
+    "use labour market data and AI for forecasting"
+  ],
+  "143": ["yes, covers both posted workers and self-employed persons"],
+  "8": ["approximately 115 days"],
+  "252": [
+    "modernising social protection systems and essential services",
+    "fostering education and skills development",
+    "fair transition towards climate neutrality",
+    "shaping the future of work"
+  ],
+  "76": [
+    "AI-exposed occupations: lower job strain than the EU average",
+    "labour-shortage occupations: higher job strain",
+    "higher AI exposure and digital skills: highest share of training received",
+    "labour-shortage occupations: report training in the preceding four weeks"
+  ],
+  "7": ["1.6 percentage points"],
+  "155": [
+    "gendered expectations and care roles",
+    "part-time accepted for women to combine paid work with childcare and housework",
+    "men viewed as primary earners",
+    "persistent stereotypes and unequal division of unpaid work",
+    "sectoral gender segregation",
+    "most male part-timers want longer hours"
+  ],
+  "48": [
+    "up-skilling and re-skilling via the European Skills Agenda",
+    "raise participation of under-represented groups (older workers, women)",
+    "improve working conditions to retain talent",
+    "attract talent from outside the EU via the EU Talent Pool"
+  ],
+  "265": ["yes, EU movers outperformed nationals in those five countries"],
+  "259": ["badanti"],
+  "84": [
+    "list (>8% non-compliance): Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, Sweden",
+    "list (hourly-wage measure): Bulgaria, Croatia, Cyprus, Luxembourg, Portugal",
+    "groups: young people, unskilled workers, women, part-time and fixed-term workers, smaller-firm employees",
+    "sectors: agriculture, construction, services"
+  ]
+}

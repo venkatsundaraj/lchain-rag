@@ -91,12 +91,25 @@ if __name__ == "__main__":
     # print(item)
     # print(any([i for i in rows if i == 10] or [bool(j) for j in rows_v1]))
 
-    import json
-    a = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261129_094724_rerank_rrf_v0_pypdf_chunks+bm25_page.json"))["rows"]}
-    b = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261127_133306_colsmol_page.jsonl"))["rows"]}
-    win  = sum(b[q] > a[q] + 0.1 for q in a)
-    lose = sum(a[q] > b[q] + 0.1 for q in a)
-    both0 = sum(a[q] == 0 and b[q] == 0 for q in a)
-    print(f"visual wins {win}, text wins {lose}, both zero {both0}, of {len(a)}")
+    # import json
+    # a = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261129_094724_rerank_rrf_v0_pypdf_chunks+bm25_page.json"))["rows"]}
+    # b = {r["query_id"]: r["ndcg@10"] for r in json.load(open("vidore_runs_V1/20261127_133306_colsmol_page.jsonl"))["rows"]}
+    # win  = sum(b[q] > a[q] + 0.1 for q in a)
+    # lose = sum(a[q] > b[q] + 0.1 for q in a)
+    # both0 = sum(a[q] == 0 and b[q] == 0 for q in a)
+    # print(f"visual wins {win}, text wins {lose}, both zero {both0}, of {len(a)}")
+    from datetime import datetime
+    import random
+    obj = {"Text", "Chart", "Other"}
+    by = {}
+
+    for i in obj:
+        for j in range(10):
+            by.setdefault(i, []).append(datetime.now())
+    # by.setdefault('hello', []).append(datetime.now())
+    # by.setdefault('hello', []).append('hello')
+    rng = random.Random(5)
+    rows = rng.sample(by["Text"], 2) + rng.sample(by["Chart"], 2)
+    print(rows)
 
     

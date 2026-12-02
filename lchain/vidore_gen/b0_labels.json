@@ -1,272 +1,478 @@
 [
- {
-  "query_id": "85",
-  "bucket": "chart",
-  "question": "Explain how labour market transitions can support the green transition in the EU, considering sectoral changes and skill demands.",
-  "reference": "Labour market transitions can support the green transition in the EU by facilitating the movement of workers from declining sectors, such as mining and quarrying, to growing sectors like renewable energy, construction, and manufacturing. This shift is driven by the need for new skills, requiring significant up-skilling and re-skilling of the workforce, particularly for low-skilled workers. The transition necessitates substantial investment in education and training to ensure a just and inclusive shift towards a net-zero economy, with policy support and social investments being crucial for managing the impacts on employment, wages, and working conditions.",
-  "answer": "Labour market transitions can support the green transition in the EU by facilitating the movement of workers from traditional, emission-intensive sectors to greener sectors, thereby aligning the workforce with the evolving demands of the economy. This process involves several key elements:\n\n1. **Sectoral Mobility**: The transition towards a net-zero economy is expected to lead to significant transformations in specific sectors, referred to as 'transforming sectors' (e.g., manufacturing, energy industries, construction). These sectors will experience changes in demand for labor, skills, and occupations, prompting workers to make sectoral transitions. For instance, there has been a net inflow of workers into most transforming sectors, indicating a shift towards greener job opportunities [p24].\n\n2. **Skills Investment**: To support these transitions, there is a pressing need for re-skilling and up-skilling initiatives. The EU has established various funding mechanisms, such as the Just Transition Fund and the Recovery and Resilience Facility, to promote targeted training programs that help workers transition from emission-intensive jobs to greener roles. This includes developing training curricula that align with the skills required in green sectors [p45][p26].\n\n3. **Addressing Barriers**: The ease of transitioning between sectors can vary based on factors such as geographical barriers and the compatibility of skill sets. For example, low-skilled workers may find it more challenging to transition to greener jobs compared to their high-skilled counterparts. Therefore, policies must address these barriers to facilitate smoother transitions [p8].\n\n4. **Quality Employment**: Ensuring that workers achieve good employment outcomes in the green transition requires a comprehensive policy approach that not only focuses on skills but also promotes quality jobs. This includes improving working conditions, providing hiring incentives in green sectors, and supporting underrepresented groups in the labor market [p26].\n\n5. **Long-term Outlook**: The anticipated employment changes due to the green transition suggest that while some sectors may face job losses (e.g., mining), others are likely to see growth in employment opportunities. This dynamic necessitates ongoing monitoring and adaptation of labor market policies to ensure that the workforce is equipped to meet the demands of a changing economy [p24].\n\nIn summary, effective labour market transitions, supported by targeted skills investments and comprehensive policies, are crucial for aligning the workforce with the green transition in the EU, ultimately contributing to a sustainable and resilient economy.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "96",
-  "bucket": "chart",
-  "question": "What underlying reasons explain the limited job mobility among employees in energy-intensive sectors across the European Union?",
-  "reference": "Limited job mobility among employees in energy-intensive sectors across the European Union is explained by high union density, male-dominated workforces, older worker profiles, and low training participation. These factors, combined with stable and well-paid jobs, reduce the incentive to move, while geographic barriers and skill mismatches with greener sectors further limit transitions.",
-  "answer": "The limited job mobility among employees in energy-intensive sectors across the European Union can be attributed to several underlying reasons:\n\n1. **Higher Trade Union Density**: Workers in energy-intensive industries tend to have a higher incidence of trade union representation, which may provide more job security and support, thereby reducing the likelihood of transitions to non-employment or other sectors [p12].\n\n2. **Gender Composition**: These industries are significantly male-dominated, which means they are less affected by transitions into inactivity due to caring responsibilities, a factor that often influences job mobility [p12].\n\n3. **Sectoral Stability**: The evidence suggests that workers in energy-intensive sectors make fewer transitions towards non-employment compared to those in other sectors, indicating a level of stability within these jobs [p24].\n\n4. **Skill Compatibility**: The skillsets of workers in energy-intensive sectors may not be as easily transferable to other sectors, particularly to greener opportunities, which can create barriers to mobility [p8].\n\n5. **Economic Factors**: The overall economic conditions, including labour shortages and the demand for skills in these sectors, may also contribute to lower mobility as firms retain employees despite weaker demand [p638].\n\nThese factors collectively contribute to a more rigid labour market within energy-intensive sectors, limiting job mobility among employees.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "275",
-  "bucket": "chart",
-  "question": "Determine the percentage of the EU population that reject the idea that women are more interested in home and children than paid work.",
-  "reference": "More than 60% of the EU population rejects the idea that women are more interested in home and children than paid work.",
-  "answer": "More than 60% of the EU population reject the stereotype that women prefer being at home over paid work, compared to less than 40% in 1990 [p63].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "1820",
-  "bucket": "chart",
-  "question": "State the AROPE rate and its trend across the EU member states.",
-  "reference": "In 2022, 27% of EU movers were at risk of AROPE, compared to 19% of nationals and 46% of TCNs. The AROPE rate for EU movers decreased by 1.4 percentage points between 2017 and 2022, indicating a slight decline. The highest rate gaps between EU movers and nationals are in Spain, Italy, Slovenia, Cyprus, Austria, and Finland, while in Ireland and Portugal, EU movers sometimes fare better than nationals.",
-  "answer": "The AROPE rate in the EU was 21.4% in 2023, showing a slight decrease from 21.6% in 2022 and 21.7% in 2021. This reflects a broadly declining trend since 2015, when the rate was 24%. The AROPE rate for children was 24.8% in 2023, which is stable compared to 24.7% in 2022, but increased from 24.0% in 2020. Overall, the AROPE rates have shown improvements across various components, despite challenges such as the COVID-19 pandemic and the energy crisis [p100][p620][p83].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "56",
-  "bucket": "chart",
-  "question": "How do labour market integration and the prevalence of part-time employment compare between EU citizens working abroad and third-country nationals within the EU?",
-  "reference": "EU citizens working abroad exhibit better labor market integration than third-country nationals (TCNs) within the EU, with higher employment rates and better access to stable employment. However, both groups face a significant share of part-time and fixed-term contracts. TCNs are more likely to work part-time and have the highest share of fixed-term contracts among the three groups.",
-  "answer": "Labour market integration for EU citizens working abroad (EU movers) is generally more favorable compared to third-country nationals (TCNs). In 2023, the employment rate for EU movers was 78%, significantly higher than the 63% employment rate for TCNs [p372]. Additionally, EU movers have a lower unemployment rate compared to TCNs, who faced an unemployment rate of 12.2% in 2023, compared to 5.4% for nationals [p664].\n\nRegarding part-time employment, EU movers consistently had around 21-22% part-time employment from 2018 to 2023, while TCNs showed a decline in part-time employment from 26% in 2018 to 22% in 2023 [p487]. The prevalence of part-time work among EU movers is influenced by specific Member States, where part-time work is more common among nationals than EU movers in most countries, except for Greece, France, and Italy [p487]. In contrast, TCNs are more frequently employed on fixed-term contracts than EU movers and nationals [p664]. \n\nOverall, EU movers experience better labour market integration and a different pattern of part-time employment compared to TCNs within the EU.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "261",
-  "bucket": "chart",
-  "question": "What caused the structural change in the data for workers deployed in the transport sector within the EU?",
-  "reference": "The structural change in the data for workers deployed in the transport sector within the EU was caused by the introduction of the EU Portal for road transport posting declarations, which became the mandatory system for operators to use for sending declarations as of 2 February 2022.",
-  "answer": "The structural change in the data for workers deployed in the transport sector within the EU was primarily caused by the implementation of the EU Portal for road transport posting declarations. This new system had a significant negative impact on the figures reported in the prior declaration tools, leading to a decline in the number of postings and posted workers in the transport sector. Specifically, the transport sector's share of posted workers decreased from around 46% in 2021 to 36% in 2022, and the number of posted workers in this sector dropped from approximately 378,000 to 298,000 during the same period [p977].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "79",
-  "bucket": "chart",
-  "question": "List the distribution of EU education funding across pre-primary/primary, secondary, and tertiary levels in 2022",
-  "reference": "The distribution of EU education funding across pre-primary/primary is 34%, secondary is 36.8%, and tertiary levels is 16.6% in 2022.",
-  "answer": "In 2022, the distribution of EU education funding was as follows: \n\n- School education (which includes pre-primary and primary levels) received approximately 70% of public spending on education, with pre-primary accounting for about 34% and secondary education for about 36.8%.\n- Tertiary education received 16.6% of public expenditure on education [p130].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "268",
-  "bucket": "chart",
-  "question": "What was the share of Italian adults with at least basic digital skills in 2023?",
-  "reference": "The share of Italian adults with at least basic digital skills in 2023 was 45.8%.",
-  "answer": "NOT IN CONTEXT.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "43",
-  "bucket": "chart",
-  "question": "List all male-dominated occupations in green new/emerging jobs and green high-demand jobs, including their approximate gender percentages.",
-  "reference": "In the EU, male-dominated occupations in green high-demand jobs (GDDI) have men comprising approximately 73% of the workforce. In green new and emerging jobs (GNDI), men comprise approximately 65% of the workforce.",
-  "answer": "NOT IN CONTEXT.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "71",
-  "bucket": "chart",
-  "question": "What patterns of workforce movement are evident in EU transforming sectors during the period from 2010 to 2020?",
-  "reference": "Between 2010 and 2020, workforce movement in EU transforming sectors was characterized by sector-to-sector transitions, tracked using retrospective self-reported employment data from the LFS. Outward mobility dipped in 2015 but rose again by 2019, with younger workers more mobile and active in training. Energy-intensive industries remained more stable, with fewer exits to inactivity or unemployment than the total economy. Mining declined steadily, while construction, transport, and renewables expanded, driving demand for re-skilling and new competencies.",
-  "answer": "During the period from 2010 to 2020, the patterns of workforce movement in EU transforming sectors indicate that sector-to-sector transition rates generally fell between 1.8% and 3.9%, remaining relatively stable over time. There was a slight upward trend observed around 2016 in some Member States. Notably, older workers tended to make fewer sector-to-sector transitions compared to younger workers, although variations existed among countries. For instance, Estonia and Finland showed higher mobility across sectors, while countries like Germany, Greece, and Romania exhibited more limited transitions, suggesting more stable employment patterns. Additionally, from 2018 to 2019, there was a net inflow of workers into all transforming sectors except for mining and extraction, indicating mixed employment changes across these sectors during the green transition [p7][p24][p8].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "234",
-  "bucket": "table",
-  "question": "Switzerland national part-time contract workers proportion 2022",
-  "reference": "Switzerland's national part-time contract workers show a proportion of 42 in 2022.",
-  "answer": "The proportion of part-time contract workers among nationals in Switzerland for the year 2022 was 42% [p415].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "246",
-  "bucket": "table",
-  "question": "What was the decline percentage in the number of posted workers in Austria for 2022?",
-  "reference": "There was a 19% decline in the number of posted workers in Austria for 2022.",
-  "answer": "The decline percentage in the number of posted workers in Austria for 2022 was -19% compared to 2021 [p960].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "74",
-  "bucket": "table",
-  "question": "ILO Convention C189 ratification EU countries 2024",
-  "reference": "As of 2024, only nine of the 27 EU Member States have ratified ILO Convention C189: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, and Sweden.",
-  "answer": "According to the information provided, by October 2024, ILO Convention C189 has been ratified by only nine EU Member States: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, and Sweden [p310].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "66",
-  "bucket": "table",
-  "question": "Analyze how full-time employment among returning health workers evolved in the Netherlands and Italy from 2018 to 2023, and describe the differences in their employment trends.",
-  "reference": "From 2018 to 2023, full-time employment among returning health workers in the Netherlands grew from 0% to 38%, while in Italy, it decreased from 100% to 69%, representing opposing employment trends.",
-  "answer": "NOT IN CONTEXT.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "25",
-  "bucket": "table",
-  "question": "In what ways did the conflict in Ukraine influence the movement of third-country nationals into Central European nations relative to those in Western Europe?",
-  "reference": "The Russian invasion of Ukraine triggered a sharp surge in TCN inflows in 2022 (+133% vs 2021). The impact was especially visible in Central Europe: Poland became a primary entry and transit country, hosting about 957,505 Ukrainians and recording heavy border activity, and Czechia’s net mobility swung from −24,000 in 2021 to +202,000 in 2022 due to a large inflow of Ukrainians. Western Europe also received many arrivals, with Germany among the main destinations and one of the countries with the highest numbers of people under temporary protection.",
-  "answer": "The conflict in Ukraine significantly influenced the movement of third-country nationals (TCNs) into Central European nations, particularly due to the influx of Ukrainian refugees fleeing the war. The inflow of TCNs into the EU reached 3,324,000 in 2022, marking a 133% increase, largely attributed to the Russian aggression against Ukraine [p444]. Central European countries like Poland and Czechia hosted a substantial number of these refugees, with Poland alone hosting 957,505 individuals as of June 2024 [p446]. \n\nIn contrast, Western European countries did not experience the same level of influx from Ukrainian refugees. While they still received TCNs, the proportions were lower compared to Central European nations, which saw a notable share of their inflows consisting of Ukrainian nationals. For instance, Czechia saw an increase in Ukrainian citizens from 32,000 in 2021 to 308,000 in 2022, highlighting the significant impact of the conflict on migration patterns in Central Europe [p453]. \n\nOverall, the conflict led to a marked increase in TCN inflows in Central European countries, while Western Europe experienced a more stable or less pronounced increase in TCNs during the same period.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "205",
-  "bucket": "table",
-  "question": "State the EU nations with a labor market participation rate exceeding 70%.",
-  "reference": "The EU nations with a labor market participation rate exceeding 70% are Lithuania, Malta, Croatia, Slovak Republic, Germany, Slovenia, Sweden, Finland, Portugal, Spain, Austria, Latvia, Hungary, Belgium, Czechia, and Luxembourg.",
-  "answer": "The EU nations with a labor market participation rate exceeding 70% are Denmark, the Netherlands, Spain, and Ireland [p681].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "80",
-  "bucket": "table",
-  "question": "What are the predominant third-country nationalities involved in worker postings within the EU, and in which main sectors are they employed across different member states?",
-  "reference": "The predominant third-country nationalities involved in worker postings within the EU are Ukrainians, who form the largest group in Belgium, Lithuania, the Netherlands, and Austria. Most postings originate from companies in Poland and Lithuania, with Poland reporting 60% of cases where TCNs are sent directly from a non-EU company. TCNs are mainly employed in the construction, manufacturing, IT, professional services, and international road transport sectors.",
-  "answer": "The predominant third-country nationalities (TCNs) involved in worker postings within the EU include Ukrainian nationals, as they represent a significant portion of posted TCNs in several Member States such as Belgium, Lithuania, the Netherlands, and Austria. Other notable TCNs mentioned include those from Belarus, Bosnia and Herzegovina, Brazil, Morocco, Turkey, and the United Kingdom, although specific percentages for these nationalities are not provided in the text.\n\nIn terms of sectors, the most popular sectors for posted workers include road freight transport, construction, and manufacturing. Road freight transport remains the main sector, covering around one third of reported postings, while construction accounts for more than 30% of all postings, and manufacturing comprises about 12% of postings [p958][p1008].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "248",
-  "bucket": "table",
-  "question": "What actions is the PES network taking in response to the rising labor shortages, as stated in its Memorandum to the EU leadership?",
-  "reference": "The PES network is responding to rising labor shortages by calling for a 'Decade of Skills' to foster collaboration between education and labor market actors, enhance labor market intelligence, and explore a 'right to training for all'. It is also supporting fair hiring of third-country workers and using labor market data and AI for forecasting.",
-  "answer": "The PES Network is taking several actions in response to rising labor shortages, as stated in its Memorandum to the EU leadership:\n\n1. **European Decade of Skills**: The Network calls for fostering collaboration between education and labor market actors, enhancing the collection and analysis of labor market intelligence, and exploring a ‘right to training for all’ to address skills and labor shortages.\n\n2. **Leveraging EU Instruments**: The Memorandum emphasizes the need for a strong commitment to employment and skills in the future multi-annual financial framework, along with a clear framework for skills, employment, and active labor market policies at the EU level.\n\n3. **Recruitment of Third-Country Nationals**: The Network underlines its involvement in the recruitment of third-country nationals to address labor market shortages.\n\n4. **Harnessing Data and Technology**: The Memorandum calls for setting common European standards for the ethical use of AI in labor market contexts and proposes an open-source digital space to facilitate collaboration among PES and stakeholders [p1055].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "143",
-  "bucket": "table",
-  "question": "Does the information from Denmark and the Netherlands cover both posted workers and self-employed persons?",
-  "reference": "Yes, the information from Denmark and the Netherlands covers both posted workers and self-employed persons.",
-  "answer": "Yes, the information from Denmark and the Netherlands covers both posted workers and self-employed persons. In Denmark, the registration for self-employed persons is required for specific sectors, and in the Netherlands, self-employed persons must register if they are active in certain sectors as well [p962].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "8",
-  "bucket": "table",
-  "question": "According to the 2022 report, what is the average length of a posting for a worker in the European Union?",
-  "reference": "According to the 2022 report, the average length of a posting for a worker in the European Union was approximately 115 days.",
-  "answer": "The average length of a posting for a worker in the European Union in 2022 was approximately 115 days [p958].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "252",
-  "bucket": "text",
-  "question": "What are the impact areas that the STR Partnership will focus on?",
-  "reference": "The STR Partnership will focus on the following four impact areas: 1. Supporting the modernisation of social protection systems and essential services, 2. Fostering education and skills development, 3. Contributing to a fair transition towards climate neutrality, and 4. Shaping the future of work.",
-  "answer": "The STR Partnership will focus on four interconnected impact areas: (i) supporting the modernisation of social protection systems and essential services, (ii) fostering education and skills development, (iii) contributing to a fair transition towards climate neutrality, and (iv) shaping the future of work [p947].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "76",
-  "bucket": "text",
-  "question": "Compare the job strain levels and access to training between AI-exposed occupations and labour-shortage occupations in the EU based on the provided data.",
-  "reference": "AI-exposed occupations generally experience lower job strain compared to the EU average, while labour-shortage occupations have higher job strain. Occupations with higher AI exposure and higher digital skills report the highest share of training received, whereas those in labour shortages report receiving training in the preceding four weeks.",
-  "answer": "AI-exposed occupations report lower job strain levels, with a significant proportion of workers experiencing below-average levels of job strain. In contrast, labour-shortage occupations report the highest proportion of job strain, with 48% of workers indicating high levels of strain. \n\nRegarding access to training, workers in AI-exposed occupations benefit from a work environment that supports learning, indicating higher access to training opportunities. Conversely, access to learning at the workplace is lowest for workers in labour-shortage occupations, suggesting that these workers have fewer opportunities for training compared to their counterparts in AI-exposed roles [p887][p906][p888].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "7",
-  "bucket": "text",
-  "question": "difference in labor productivity growth between eu and us in q4 2024 percentage points",
-  "reference": "The difference in labor productivity growth between the EU and the US in Q4 2024 is 1.6 percentage points.",
-  "answer": "In Q4 2024, the US experienced an annual productivity growth of 2.5%, which was 1.6 percentage points above the EU's productivity growth of 0.9% in the same period [p863].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "155",
-  "bucket": "text",
-  "question": "Why do men in the EU work fewer part-time jobs than women?",
-  "reference": "Men in the EU work fewer part-time jobs than women due to gendered expectations and care roles. Part-time work is socially accepted for women to balance paid work with childcare and housework, while men are viewed as primary earners. Persistent stereotypes, unequal division of unpaid work, and sectoral gender segregation further limit men’s uptake of part-time roles, with most male part-timers desiring longer hours.",
-  "answer": "Men in the EU work fewer part-time jobs than women due to gendered attitudes towards work, which identify men as primary earners and women as primary caretakers. This societal perception contributes to men taking up part-time work less often than women, and when they do, they are less likely to consider it a desired choice. Additionally, only about 8% of employed men work part-time, and this proportion is even lower among fathers of young children (5%), indicating that part-time work is not commonly viewed as an acceptable arrangement for men [p850].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "87",
-  "bucket": "text",
-  "question": "Is the EU's projected job growth from the green transition contingent on resolving public sector skills shortages in clean energy? (Yes/No?)",
-  "reference": "Yes, the EU's projected job growth from the green transition is contingent on resolving public sector skills shortages in clean energy.",
-  "answer": "NOT IN CONTEXT.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "48",
-  "bucket": "text",
-  "question": "What measures are part of the EU's 2024 Action Plan on Labour and Skills Shortages aimed at tackling workforce imbalances?",
-  "reference": "The EU's 2024 Action Plan on Labour and Skills Shortages, adopted in March 2024, aims to tackle workforce imbalances by mobilizing underutilized resources. Key measures include upskilling and reskilling through the European Skills Agenda, increasing labor force participation among underrepresented groups such as older workers and women, improving working conditions to retain talent, and attracting talent from outside the EU through the new EU Talent Pool.",
-  "answer": "The EU's 2024 Action Plan on Labour and Skills Shortages includes measures related to: (i) activation of under-represented people in the labour market, (ii) support for skills, training, and education, (iii) improving working conditions, (iv) enhancing fair intra-EU mobility, and (v) attracting talent from outside the EU [p635].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "149",
-  "bucket": "text",
-  "question": "In what ways do Belgium-FOREM and Denmark's strategies for digital inclusion of vulnerable jobseekers vary regarding outreach methods and the delivery of services?",
-  "reference": "Belgium-FOREM conducted a study visit to Denmark to learn about practices such as rapid intake, advisor-validated CVs, and prioritized job seeking actions, highlighting collaboration facilitated by the European PES Network. However, the document does not provide sufficient details on Denmark's outreach methods or service delivery strategies, nor on Belgium-FOREM's own methods, to fully compare the two approaches.",
-  "answer": "NOT IN CONTEXT.",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "265",
-  "bucket": "text",
-  "question": "Do EU movers in Malta, Finland, Czechia, Ireland, and the Netherlands outperform nationals in digital skills?",
-  "reference": "Yes, in Malta, Finland, Czechia, Ireland, and the Netherlands, EU movers outperformed nationals in digital skills.",
-  "answer": "Yes, EU movers in Malta, Finland, Czechia, Ireland, and the Netherlands outperform nationals in digital skills [p521].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "259",
-  "bucket": "text",
-  "question": "Name the live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers.",
-  "reference": "The live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers is called 'badanti'.",
-  "answer": "The live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers is referred to as \"badanti\" [p166].",
-  "human": "",
-  "note": ""
- },
- {
-  "query_id": "84",
-  "bucket": "text",
-  "question": "List the EU countries where minimum wage non-compliance is particularly high and identify the vulnerable worker groups most affected in those countries.",
-  "reference": "High minimum wage non-compliance (>8% of the workforce) is reported in Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, and Sweden. Using hourly wages, high rates are also observed in Bulgaria, Croatia, Cyprus, Luxembourg, and Portugal. Vulnerable groups most affected include young people, unskilled workers, women, part-time and fixed-term workers, employees in smaller firms, and those in agriculture, construction, and services.",
-  "answer": "The EU countries where minimum wage non-compliance is particularly high include Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, and Sweden [p797]. The vulnerable worker groups most affected by non-compliance are young people, unskilled workers, women, part-time workers, and those employed in smaller firms [p797].",
-  "human": "",
-  "note": ""
- }
+  {
+    "query_id": "85",
+    "bucket": "chart",
+    "question": "Explain how labour market transitions can support the green transition in the EU, considering sectoral changes and skill demands.",
+    "reference": "Labour market transitions can support the green transition in the EU by facilitating the movement of workers from declining sectors, such as mining and quarrying, to growing sectors like renewable energy, construction, and manufacturing. This shift is driven by the need for new skills, requiring significant up-skilling and re-skilling of the workforce, particularly for low-skilled workers. The transition necessitates substantial investment in education and training to ensure a just and inclusive shift towards a net-zero economy, with policy support and social investments being crucial for managing the impacts on employment, wages, and working conditions.",
+    "answer": "Labour market transitions can support the green transition in the EU by facilitating the movement of workers from traditional, emission-intensive sectors to greener sectors, thereby aligning the workforce with the evolving demands of the economy. This process involves several key elements:\n\n1. **Sectoral Mobility**: The transition towards a net-zero economy is expected to lead to significant transformations in specific sectors, referred to as 'transforming sectors' (e.g., manufacturing, energy industries, construction). These sectors will experience changes in demand for labor, skills, and occupations, prompting workers to make sectoral transitions. For instance, there has been a net inflow of workers into most transforming sectors, indicating a shift towards greener job opportunities [p24].\n\n2. **Skills Investment**: To support these transitions, there is a pressing need for re-skilling and up-skilling initiatives. The EU has established various funding mechanisms, such as the Just Transition Fund and the Recovery and Resilience Facility, to promote targeted training programs that help workers transition from emission-intensive jobs to greener roles. This includes developing training curricula that align with the skills required in green sectors [p45][p26].\n\n3. **Addressing Barriers**: The ease of transitioning between sectors can vary based on factors such as geographical barriers and the compatibility of skill sets. For example, low-skilled workers may find it more challenging to transition to greener jobs compared to their high-skilled counterparts. Therefore, policies must address these barriers to facilitate smoother transitions [p8].\n\n4. **Quality Employment**: Ensuring that workers achieve good employment outcomes in the green transition requires a comprehensive policy approach that not only focuses on skills but also promotes quality jobs. This includes improving working conditions, providing hiring incentives in green sectors, and supporting underrepresented groups in the labor market [p26].\n\n5. **Long-term Outlook**: The anticipated employment changes due to the green transition suggest that while some sectors may face job losses (e.g., mining), others are likely to see growth in employment opportunities. This dynamic necessitates ongoing monitoring and adaptation of labor market policies to ensure that the workforce is equipped to meet the demands of a changing economy [p24].\n\nIn summary, effective labour market transitions, supported by targeted skills investments and comprehensive policies, are crucial for aligning the workforce with the green transition in the EU, ultimately contributing to a sustainable and resilient economy.",
+    "human": "partial",
+    "note": "Supports up-skilling and re-skilling, particularly for low-skilled workers, and investment in education and training. Does not fully establish the specified sector transitions or the complete policy and social investment requirements.",
+    "human_v1": "correct",
+    "facts": [
+      "workers move out of declining sectors such as mining and quarrying",
+      "into growing sectors: renewable energy, construction, manufacturing",
+      "up-skilling and re-skilling needed, especially for low-skilled workers",
+      "substantial investment in education and training needed",
+      "policy support and social investment manage effects on employment, wages, working conditions"
+    ],
+    "present": 2,
+    "contradiction": false
+  },
+  {
+    "query_id": "96",
+    "bucket": "chart",
+    "question": "What underlying reasons explain the limited job mobility among employees in energy-intensive sectors across the European Union?",
+    "reference": "Limited job mobility among employees in energy-intensive sectors across the European Union is explained by high union density, male-dominated workforces, older worker profiles, and low training participation. These factors, combined with stable and well-paid jobs, reduce the incentive to move, while geographic barriers and skill mismatches with greener sectors further limit transitions.",
+    "answer": "The limited job mobility among employees in energy-intensive sectors across the European Union can be attributed to several underlying reasons:\n\n1. **Higher Trade Union Density**: Workers in energy-intensive industries tend to have a higher incidence of trade union representation, which may provide more job security and support, thereby reducing the likelihood of transitions to non-employment or other sectors [p12].\n\n2. **Gender Composition**: These industries are significantly male-dominated, which means they are less affected by transitions into inactivity due to caring responsibilities, a factor that often influences job mobility [p12].\n\n3. **Sectoral Stability**: The evidence suggests that workers in energy-intensive sectors make fewer transitions towards non-employment compared to those in other sectors, indicating a level of stability within these jobs [p24].\n\n4. **Skill Compatibility**: The skillsets of workers in energy-intensive sectors may not be as easily transferable to other sectors, particularly to greener opportunities, which can create barriers to mobility [p8].\n\n5. **Economic Factors**: The overall economic conditions, including labour shortages and the demand for skills in these sectors, may also contribute to lower mobility as firms retain employees despite weaker demand [p638].\n\nThese factors collectively contribute to a more rigid labour market within energy-intensive sectors, limiting job mobility among employees.",
+    "human": "partial",
+    "note": "Supports high union density, male-dominated workforce, and skill mismatch with greener sectors. Does not establish older worker profiles, low training participation, stable well-paid jobs reducing mobility incentives, or geographic barriers.",
+    "human_v1": "correct",
+    "facts": [
+      "high union density",
+      "male-dominated workforce",
+      "older worker profile",
+      "low training participation",
+      "stable, well-paid jobs reduce the incentive to move",
+      "geographic barriers",
+      "skill mismatch with greener sectors"
+    ],
+    "present": 3,
+    "contradiction": false
+  },
+  {
+    "query_id": "275",
+    "bucket": "chart",
+    "question": "Determine the percentage of the EU population that reject the idea that women are more interested in home and children than paid work.",
+    "reference": "More than 60% of the EU population rejects the idea that women are more interested in home and children than paid work.",
+    "answer": "More than 60% of the EU population reject the stereotype that women prefer being at home over paid work, compared to less than 40% in 1990 [p63].",
+    "human": "correct",
+    "note": "Correctly identifies that more than 60% reject the stated stereotype.",
+    "human_v1": "correct",
+    "facts": ["more than 60% reject the idea"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "1820",
+    "bucket": "chart",
+    "question": "State the AROPE rate and its trend across the EU member states.",
+    "reference": "In 2022, 27% of EU movers were at risk of AROPE, compared to 19% of nationals and 46% of TCNs. The AROPE rate for EU movers decreased by 1.4 percentage points between 2017 and 2022, indicating a slight decline. The highest rate gaps between EU movers and nationals are in Spain, Italy, Slovenia, Cyprus, Austria, and Finland, while in Ireland and Portugal, EU movers sometimes fare better than nationals.",
+    "answer": "The AROPE rate in the EU was 21.4% in 2023, showing a slight decrease from 21.6% in 2022 and 21.7% in 2021. This reflects a broadly declining trend since 2015, when the rate was 24%. The AROPE rate for children was 24.8% in 2023, which is stable compared to 24.7% in 2022, but increased from 24.0% in 2020. Overall, the AROPE rates have shown improvements across various components, despite challenges such as the COVID-19 pandemic and the energy crisis [p100][p620][p83].",
+    "human": "incorrect",
+    "note": "Discusses the overall EU AROPE rate and children's rate rather than the AROPE rates of EU movers, nationals, and TCNs or their differences across member states.",
+    "human_v1": "correct",
+    "facts": [
+      "27% of EU movers at risk of AROPE in 2022",
+      "19% of nationals",
+      "46% of TCNs",
+      "EU movers' rate fell 1.4 pp between 2017 and 2022",
+      "largest mover-national gaps: Spain, Italy, Slovenia, Cyprus, Austria, Finland",
+      "in Ireland and Portugal EU movers sometimes fare better than nationals"
+    ],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "56",
+    "bucket": "chart",
+    "question": "How do labour market integration and the prevalence of part-time employment compare between EU citizens working abroad and third-country nationals within the EU?",
+    "reference": "EU citizens working abroad exhibit better labor market integration than third-country nationals (TCNs) within the EU, with higher employment rates and better access to stable employment. However, both groups face a significant share of part-time and fixed-term contracts. TCNs are more likely to work part-time and have the highest share of fixed-term contracts among the three groups.",
+    "answer": "Labour market integration for EU citizens working abroad (EU movers) is generally more favorable compared to third-country nationals (TCNs). In 2023, the employment rate for EU movers was 78%, significantly higher than the 63% employment rate for TCNs [p372]. Additionally, EU movers have a lower unemployment rate compared to TCNs, who faced an unemployment rate of 12.2% in 2023, compared to 5.4% for nationals [p664].\n\nRegarding part-time employment, EU movers consistently had around 21-22% part-time employment from 2018 to 2023, while TCNs showed a decline in part-time employment from 26% in 2018 to 22% in 2023 [p487]. The prevalence of part-time work among EU movers is influenced by specific Member States, where part-time work is more common among nationals than EU movers in most countries, except for Greece, France, and Italy [p487]. In contrast, TCNs are more frequently employed on fixed-term contracts than EU movers and nationals [p664]. \n\nOverall, EU movers experience better labour market integration and a different pattern of part-time employment compared to TCNs within the EU.",
+    "human": "partial",
+    "note": "Supports better integration of EU movers, their higher employment rates, higher part-time employment among TCNs in the reported comparison, and the highest share of fixed-term contracts among TCNs. Does not establish better access to stable employment or the complete comparison of significant part-time and fixed-term contract shares.",
+    "human_v1": "partial",
+    "facts": [
+      "EU movers better integrated than TCNs",
+      "EU movers have higher employment rates",
+      "EU movers have better access to stable employment",
+      "both groups have a significant share of part-time and fixed-term contracts",
+      "TCNs more likely to work part-time",
+      "TCNs have the highest share of fixed-term contracts"
+    ],
+    "present": 4,
+    "contradiction": false
+  },
+  {
+    "query_id": "261",
+    "bucket": "chart",
+    "question": "What caused the structural change in the data for workers deployed in the transport sector within the EU?",
+    "reference": "The structural change in the data for workers deployed in the transport sector within the EU was caused by the introduction of the EU Portal for road transport posting declarations, which became the mandatory system for operators to use for sending declarations as of 2 February 2022.",
+    "answer": "The structural change in the data for workers deployed in the transport sector within the EU was primarily caused by the implementation of the EU Portal for road transport posting declarations. This new system had a significant negative impact on the figures reported in the prior declaration tools, leading to a decline in the number of postings and posted workers in the transport sector. Specifically, the transport sector's share of posted workers decreased from around 46% in 2021 to 36% in 2022, and the number of posted workers in this sector dropped from approximately 378,000 to 298,000 during the same period [p977].",
+    "human": "correct",
+    "note": "Correctly identifies the introduction of the EU Portal for road transport posting declarations as the cause.",
+    "human_v1": "correct",
+    "facts": [
+      "caused by the introduction of the EU Portal for road transport posting declarations (mandatory from 2 Feb 2022)"
+    ],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "79",
+    "bucket": "chart",
+    "question": "List the distribution of EU education funding across pre-primary/primary, secondary, and tertiary levels in 2022",
+    "reference": "The distribution of EU education funding across pre-primary/primary is 34%, secondary is 36.8%, and tertiary levels is 16.6% in 2022.",
+    "answer": "In 2022, the distribution of EU education funding was as follows: \n\n- School education (which includes pre-primary and primary levels) received approximately 70% of public spending on education, with pre-primary accounting for about 34% and secondary education for about 36.8%.\n- Tertiary education received 16.6% of public expenditure on education [p130].",
+    "human": "correct",
+    "note": "Correctly provides all three education funding percentages for pre-primary/primary, secondary, and tertiary education.",
+    "human_v1": "partial",
+    "facts": ["pre-primary/primary 34%", "secondary 36.8%", "tertiary 16.6%"],
+    "present": 3,
+    "contradiction": false
+  },
+  {
+    "query_id": "268",
+    "bucket": "chart",
+    "question": "What was the share of Italian adults with at least basic digital skills in 2023?",
+    "reference": "The share of Italian adults with at least basic digital skills in 2023 was 45.8%.",
+    "answer": "NOT IN CONTEXT.",
+    "human": "refused",
+    "note": "",
+    "human_v1": "refused",
+    "facts": [],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "43",
+    "bucket": "chart",
+    "question": "List all male-dominated occupations in green new/emerging jobs and green high-demand jobs, including their approximate gender percentages.",
+    "reference": "In the EU, male-dominated occupations in green high-demand jobs (GDDI) have men comprising approximately 73% of the workforce. In green new and emerging jobs (GNDI), men comprise approximately 65% of the workforce.",
+    "answer": "NOT IN CONTEXT.",
+    "human": "refused",
+    "note": "",
+    "human_v1": "refused",
+    "facts": [],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "71",
+    "bucket": "chart",
+    "question": "What patterns of workforce movement are evident in EU transforming sectors during the period from 2010 to 2020?",
+    "reference": "Between 2010 and 2020, workforce movement in EU transforming sectors was characterized by sector-to-sector transitions, tracked using retrospective self-reported employment data from the LFS. Outward mobility dipped in 2015 but rose again by 2019, with younger workers more mobile and active in training. Energy-intensive industries remained more stable, with fewer exits to inactivity or unemployment than the total economy. Mining declined steadily, while construction, transport, and renewables expanded, driving demand for re-skilling and new competencies.",
+    "answer": "During the period from 2010 to 2020, the patterns of workforce movement in EU transforming sectors indicate that sector-to-sector transition rates generally fell between 1.8% and 3.9%, remaining relatively stable over time. There was a slight upward trend observed around 2016 in some Member States. Notably, older workers tended to make fewer sector-to-sector transitions compared to younger workers, although variations existed among countries. For instance, Estonia and Finland showed higher mobility across sectors, while countries like Germany, Greece, and Romania exhibited more limited transitions, suggesting more stable employment patterns. Additionally, from 2018 to 2019, there was a net inflow of workers into all transforming sectors except for mining and extraction, indicating mixed employment changes across these sectors during the green transition [p7][p24][p8].",
+    "human": "incorrect",
+    "note": "Does not establish the 2015 outward mobility decline and subsequent recovery, younger workers' training participation, energy-intensive sector stability, or the specified mining and expanding sector trends.",
+    "human_v1": "correct",
+    "facts": [
+      "outward mobility dipped in 2015 and rose again by 2019",
+      "younger workers more mobile and more active in training",
+      "energy-intensive industries more stable, fewer exits to inactivity or unemployment",
+      "mining declined steadily",
+      "construction, transport and renewables expanded"
+    ],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "234",
+    "bucket": "table",
+    "question": "Switzerland national part-time contract workers proportion 2022",
+    "reference": "Switzerland's national part-time contract workers show a proportion of 42 in 2022.",
+    "answer": "The proportion of part-time contract workers among nationals in Switzerland for the year 2022 was 42% [p415].",
+    "human": "correct",
+    "note": "Correctly identifies the 42% proportion for Switzerland in 2022.",
+    "human_v1": "correct",
+    "facts": ["42 (%) in 2022"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "246",
+    "bucket": "table",
+    "question": "What was the decline percentage in the number of posted workers in Austria for 2022?",
+    "reference": "There was a 19% decline in the number of posted workers in Austria for 2022.",
+    "answer": "The decline percentage in the number of posted workers in Austria for 2022 was -19% compared to 2021 [p960].",
+    "human": "correct",
+    "note": "Correctly identifies the 19% decline in posted workers in Austria in 2022.",
+    "human_v1": "correct",
+    "facts": ["19% decline"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "74",
+    "bucket": "table",
+    "question": "ILO Convention C189 ratification EU countries 2024",
+    "reference": "As of 2024, only nine of the 27 EU Member States have ratified ILO Convention C189: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, and Sweden.",
+    "answer": "According to the information provided, by October 2024, ILO Convention C189 has been ratified by only nine EU Member States: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, and Sweden [p310].",
+    "human": "partial",
+    "note": "Correctly lists all nine EU member states that ratified ILO Convention C189.",
+    "human_v1": "incorrect",
+    "facts": [
+      "nine of the 27 member states have ratified",
+      "list: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, Sweden"
+    ],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "66",
+    "bucket": "table",
+    "question": "Analyze how full-time employment among returning health workers evolved in the Netherlands and Italy from 2018 to 2023, and describe the differences in their employment trends.",
+    "reference": "From 2018 to 2023, full-time employment among returning health workers in the Netherlands grew from 0% to 38%, while in Italy, it decreased from 100% to 69%, representing opposing employment trends.",
+    "answer": "NOT IN CONTEXT.",
+    "human": "refused",
+    "note": "",
+    "human_v1": "refused",
+    "facts": [],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "25",
+    "bucket": "table",
+    "question": "In what ways did the conflict in Ukraine influence the movement of third-country nationals into Central European nations relative to those in Western Europe?",
+    "reference": "The Russian invasion of Ukraine triggered a sharp surge in TCN inflows in 2022 (+133% vs 2021). The impact was especially visible in Central Europe: Poland became a primary entry and transit country, hosting about 957,505 Ukrainians and recording heavy border activity, and Czechia’s net mobility swung from −24,000 in 2021 to +202,000 in 2022 due to a large inflow of Ukrainians. Western Europe also received many arrivals, with Germany among the main destinations and one of the countries with the highest numbers of people under temporary protection.",
+    "answer": "The conflict in Ukraine significantly influenced the movement of third-country nationals (TCNs) into Central European nations, particularly due to the influx of Ukrainian refugees fleeing the war. The inflow of TCNs into the EU reached 3,324,000 in 2022, marking a 133% increase, largely attributed to the Russian aggression against Ukraine [p444]. Central European countries like Poland and Czechia hosted a substantial number of these refugees, with Poland alone hosting 957,505 individuals as of June 2024 [p446]. \n\nIn contrast, Western European countries did not experience the same level of influx from Ukrainian refugees. While they still received TCNs, the proportions were lower compared to Central European nations, which saw a notable share of their inflows consisting of Ukrainian nationals. For instance, Czechia saw an increase in Ukrainian citizens from 32,000 in 2021 to 308,000 in 2022, highlighting the significant impact of the conflict on migration patterns in Central Europe [p453]. \n\nOverall, the conflict led to a marked increase in TCN inflows in Central European countries, while Western Europe experienced a more stable or less pronounced increase in TCNs during the same period.",
+    "human": "partial",
+    "note": "Supports the 133% increase in TCN inflows and the particularly visible impact in Central Europe. Mentions Poland's hosting figure but does not establish its entry/transit role, Czechia's net mobility figures, or Germany's position as a major Western European destination.",
+    "human_v1": "correct",
+    "facts": [
+      "TCN inflows rose sharply in 2022, +133% vs 2021",
+      "impact especially visible in Central Europe",
+      "Poland a primary entry/transit country, hosting about 957,505 Ukrainians",
+      "Czechia net mobility swung from -24,000 (2021) to +202,000 (2022)",
+      "Western Europe also received many arrivals; Germany among the main destinations"
+    ],
+    "present": 2,
+    "contradiction": false
+  },
+  {
+    "query_id": "205",
+    "bucket": "table",
+    "question": "State the EU nations with a labor market participation rate exceeding 70%.",
+    "reference": "The EU nations with a labor market participation rate exceeding 70% are Lithuania, Malta, Croatia, Slovak Republic, Germany, Slovenia, Sweden, Finland, Portugal, Spain, Austria, Latvia, Hungary, Belgium, Czechia, and Luxembourg.",
+    "answer": "The EU nations with a labor market participation rate exceeding 70% are Denmark, the Netherlands, Spain, and Ireland [p681].",
+    "human": "incorrect",
+    "note": "The answer provides a list of countries that contradicts the reference's closed list of 16 countries. Only Spain overlaps; Denmark, the Netherlands, and Ireland are outside the reference list.",
+    "human_v1": "partial",
+    "facts": [
+      "list: Lithuania, Malta, Croatia, Slovak Republic, Germany, Slovenia, Sweden, Finland, Portugal, Spain, Austria, Latvia, Hungary, Belgium, Czechia, Luxembourg"
+    ],
+    "present": 0,
+    "contradiction": true
+  },
+  {
+    "query_id": "80",
+    "bucket": "table",
+    "question": "What are the predominant third-country nationalities involved in worker postings within the EU, and in which main sectors are they employed across different member states?",
+    "reference": "The predominant third-country nationalities involved in worker postings within the EU are Ukrainians, who form the largest group in Belgium, Lithuania, the Netherlands, and Austria. Most postings originate from companies in Poland and Lithuania, with Poland reporting 60% of cases where TCNs are sent directly from a non-EU company. TCNs are mainly employed in the construction, manufacturing, IT, professional services, and international road transport sectors.",
+    "answer": "The predominant third-country nationalities (TCNs) involved in worker postings within the EU include Ukrainian nationals, as they represent a significant portion of posted TCNs in several Member States such as Belgium, Lithuania, the Netherlands, and Austria. Other notable TCNs mentioned include those from Belarus, Bosnia and Herzegovina, Brazil, Morocco, Turkey, and the United Kingdom, although specific percentages for these nationalities are not provided in the text.\n\nIn terms of sectors, the most popular sectors for posted workers include road freight transport, construction, and manufacturing. Road freight transport remains the main sector, covering around one third of reported postings, while construction accounts for more than 30% of all postings, and manufacturing comprises about 12% of postings [p958][p1008].",
+    "human": "incorrect",
+    "note": "Identifies Ukrainians and some relevant sectors but does not establish the complete country-specific predominance, posting origins, Poland's 60% figure, or the complete list of employment sectors.",
+    "human_v1": "correct",
+    "facts": [
+      "Ukrainians are the predominant TCN group",
+      "largest group in Belgium, Lithuania, Netherlands, Austria",
+      "most postings originate from companies in Poland and Lithuania",
+      "Poland: 60% of cases are TCNs sent directly from a non-EU company",
+      "sectors: construction, manufacturing, IT, professional services, international road transport"
+    ],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "248",
+    "bucket": "table",
+    "question": "What actions is the PES network taking in response to the rising labor shortages, as stated in its Memorandum to the EU leadership?",
+    "reference": "The PES network is responding to rising labor shortages by calling for a 'Decade of Skills' to foster collaboration between education and labor market actors, enhance labor market intelligence, and explore a 'right to training for all'. It is also supporting fair hiring of third-country workers and using labor market data and AI for forecasting.",
+    "answer": "The PES Network is taking several actions in response to rising labor shortages, as stated in its Memorandum to the EU leadership:\n\n1. **European Decade of Skills**: The Network calls for fostering collaboration between education and labor market actors, enhancing the collection and analysis of labor market intelligence, and exploring a ‘right to training for all’ to address skills and labor shortages.\n\n2. **Leveraging EU Instruments**: The Memorandum emphasizes the need for a strong commitment to employment and skills in the future multi-annual financial framework, along with a clear framework for skills, employment, and active labor market policies at the EU level.\n\n3. **Recruitment of Third-Country Nationals**: The Network underlines its involvement in the recruitment of third-country nationals to address labor market shortages.\n\n4. **Harnessing Data and Technology**: The Memorandum calls for setting common European standards for the ethical use of AI in labor market contexts and proposes an open-source digital space to facilitate collaboration among PES and stakeholders [p1055].",
+    "human": "partial",
+    "note": "Supports the Decade of Skills collaboration, labour market intelligence, and right to training for all. Does not establish fair hiring of third-country workers or the use of labour market data and AI specifically for forecasting.",
+    "human_v1": "correct",
+    "facts": [
+      "Decade of Skills: collaboration between education and labour market actors",
+      "enhance labour market intelligence",
+      "explore a right to training for all",
+      "support fair hiring of third-country workers",
+      "use labour market data and AI for forecasting"
+    ],
+    "present": 3,
+    "contradiction": false
+  },
+  {
+    "query_id": "143",
+    "bucket": "table",
+    "question": "Does the information from Denmark and the Netherlands cover both posted workers and self-employed persons?",
+    "reference": "Yes, the information from Denmark and the Netherlands covers both posted workers and self-employed persons.",
+    "answer": "Yes, the information from Denmark and the Netherlands covers both posted workers and self-employed persons. In Denmark, the registration for self-employed persons is required for specific sectors, and in the Netherlands, self-employed persons must register if they are active in certain sectors as well [p962].",
+    "human": "correct",
+    "note": "Correctly confirms coverage of both posted workers and self-employed persons in Denmark and the Netherlands.",
+    "human_v1": "correct",
+    "facts": ["yes, covers both posted workers and self-employed persons"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "8",
+    "bucket": "table",
+    "question": "According to the 2022 report, what is the average length of a posting for a worker in the European Union?",
+    "reference": "According to the 2022 report, the average length of a posting for a worker in the European Union was approximately 115 days.",
+    "answer": "The average length of a posting for a worker in the European Union in 2022 was approximately 115 days [p958].",
+    "human": "correct",
+    "note": "Correctly identifies the average posting duration as approximately 115 days.",
+    "human_v1": "correct",
+    "facts": ["approximately 115 days"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "252",
+    "bucket": "text",
+    "question": "What are the impact areas that the STR Partnership will focus on?",
+    "reference": "The STR Partnership will focus on the following four impact areas: 1. Supporting the modernisation of social protection systems and essential services, 2. Fostering education and skills development, 3. Contributing to a fair transition towards climate neutrality, and 4. Shaping the future of work.",
+    "answer": "The STR Partnership will focus on four interconnected impact areas: (i) supporting the modernisation of social protection systems and essential services, (ii) fostering education and skills development, (iii) contributing to a fair transition towards climate neutrality, and (iv) shaping the future of work [p947].",
+    "human": "correct",
+    "note": "Correctly identifies all four STR Partnership impact areas.",
+    "human_v1": "correct",
+    "facts": [
+      "modernising social protection systems and essential services",
+      "fostering education and skills development",
+      "fair transition towards climate neutrality",
+      "shaping the future of work"
+    ],
+    "present": 4,
+    "contradiction": false
+  },
+  {
+    "query_id": "76",
+    "bucket": "text",
+    "question": "Compare the job strain levels and access to training between AI-exposed occupations and labour-shortage occupations in the EU based on the provided data.",
+    "reference": "AI-exposed occupations generally experience lower job strain compared to the EU average, while labour-shortage occupations have higher job strain. Occupations with higher AI exposure and higher digital skills report the highest share of training received, whereas those in labour shortages report receiving training in the preceding four weeks.",
+    "answer": "AI-exposed occupations report lower job strain levels, with a significant proportion of workers experiencing below-average levels of job strain. In contrast, labour-shortage occupations report the highest proportion of job strain, with 48% of workers indicating high levels of strain. \n\nRegarding access to training, workers in AI-exposed occupations benefit from a work environment that supports learning, indicating higher access to training opportunities. Conversely, access to learning at the workplace is lowest for workers in labour-shortage occupations, suggesting that these workers have fewer opportunities for training compared to their counterparts in AI-exposed roles [p887][p906][p888].",
+    "human": "partial",
+    "note": "Correctly establishes lower job strain in AI-exposed occupations and higher job strain in labour-shortage occupations. Does not establish the specific training participation findings for higher AI exposure and digital skills or training received in the preceding four weeks.",
+    "human_v1": "correct",
+    "facts": [
+      "AI-exposed occupations: lower job strain than the EU average",
+      "labour-shortage occupations: higher job strain",
+      "higher AI exposure and digital skills: highest share of training received",
+      "labour-shortage occupations: report training in the preceding four weeks"
+    ],
+    "present": 2,
+    "contradiction": false
+  },
+  {
+    "query_id": "7",
+    "bucket": "text",
+    "question": "difference in labor productivity growth between eu and us in q4 2024 percentage points",
+    "reference": "The difference in labor productivity growth between the EU and the US in Q4 2024 is 1.6 percentage points.",
+    "answer": "In Q4 2024, the US experienced an annual productivity growth of 2.5%, which was 1.6 percentage points above the EU's productivity growth of 0.9% in the same period [p863].",
+    "human": "correct",
+    "note": "Correctly identifies the 1.6 percentage-point difference between EU and US labour productivity growth.",
+    "human_v1": "correct",
+    "facts": ["1.6 percentage points"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "155",
+    "bucket": "text",
+    "question": "Why do men in the EU work fewer part-time jobs than women?",
+    "reference": "Men in the EU work fewer part-time jobs than women due to gendered expectations and care roles. Part-time work is socially accepted for women to balance paid work with childcare and housework, while men are viewed as primary earners. Persistent stereotypes, unequal division of unpaid work, and sectoral gender segregation further limit men’s uptake of part-time roles, with most male part-timers desiring longer hours.",
+    "answer": "Men in the EU work fewer part-time jobs than women due to gendered attitudes towards work, which identify men as primary earners and women as primary caretakers. This societal perception contributes to men taking up part-time work less often than women, and when they do, they are less likely to consider it a desired choice. Additionally, only about 8% of employed men work part-time, and this proportion is even lower among fathers of young children (5%), indicating that part-time work is not commonly viewed as an acceptable arrangement for men [p850].",
+    "human": "partial",
+    "note": "Supports gendered expectations and care roles, and the perception of men as primary earners. Does not establish the specific acceptance of part-time work for childcare and housework, unequal unpaid work, sectoral gender segregation, or the preference of most male part-timers for longer hours.",
+    "human_v1": "correct",
+    "facts": [
+      "gendered expectations and care roles",
+      "part-time accepted for women to combine paid work with childcare and housework",
+      "men viewed as primary earners",
+      "persistent stereotypes and unequal division of unpaid work",
+      "sectoral gender segregation",
+      "most male part-timers want longer hours"
+    ],
+    "present": 2,
+    "contradiction": false
+  },
+  {
+    "query_id": "87",
+    "bucket": "text",
+    "question": "Is the EU's projected job growth from the green transition contingent on resolving public sector skills shortages in clean energy? (Yes/No?)",
+    "reference": "Yes, the EU's projected job growth from the green transition is contingent on resolving public sector skills shortages in clean energy.",
+    "answer": "NOT IN CONTEXT.",
+    "human": "refused",
+    "note": "",
+    "human_v1": "refused",
+    "facts": [],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "48",
+    "bucket": "text",
+    "question": "What measures are part of the EU's 2024 Action Plan on Labour and Skills Shortages aimed at tackling workforce imbalances?",
+    "reference": "The EU's 2024 Action Plan on Labour and Skills Shortages, adopted in March 2024, aims to tackle workforce imbalances by mobilizing underutilized resources. Key measures include upskilling and reskilling through the European Skills Agenda, increasing labor force participation among underrepresented groups such as older workers and women, improving working conditions to retain talent, and attracting talent from outside the EU through the new EU Talent Pool.",
+    "answer": "The EU's 2024 Action Plan on Labour and Skills Shortages includes measures related to: (i) activation of under-represented people in the labour market, (ii) support for skills, training, and education, (iii) improving working conditions, (iv) enhancing fair intra-EU mobility, and (v) attracting talent from outside the EU [p635].",
+    "human": "partial",
+    "note": "Supports improving working conditions. Other measures are described generally but do not establish the specific European Skills Agenda, participation of older workers and women, or the EU Talent Pool.",
+    "human_v1": "partial",
+    "facts": [
+      "up-skilling and re-skilling via the European Skills Agenda",
+      "raise participation of under-represented groups (older workers, women)",
+      "improve working conditions to retain talent",
+      "attract talent from outside the EU via the EU Talent Pool"
+    ],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "149",
+    "bucket": "text",
+    "question": "In what ways do Belgium-FOREM and Denmark's strategies for digital inclusion of vulnerable jobseekers vary regarding outreach methods and the delivery of services?",
+    "reference": "Belgium-FOREM conducted a study visit to Denmark to learn about practices such as rapid intake, advisor-validated CVs, and prioritized job seeking actions, highlighting collaboration facilitated by the European PES Network. However, the document does not provide sufficient details on Denmark's outreach methods or service delivery strategies, nor on Belgium-FOREM's own methods, to fully compare the two approaches.",
+    "answer": "NOT IN CONTEXT.",
+    "human": "refused",
+    "note": "",
+    "human_v1": "refused",
+    "facts": [],
+    "present": 0,
+    "contradiction": false
+  },
+  {
+    "query_id": "265",
+    "bucket": "text",
+    "question": "Do EU movers in Malta, Finland, Czechia, Ireland, and the Netherlands outperform nationals in digital skills?",
+    "reference": "Yes, in Malta, Finland, Czechia, Ireland, and the Netherlands, EU movers outperformed nationals in digital skills.",
+    "answer": "Yes, EU movers in Malta, Finland, Czechia, Ireland, and the Netherlands outperform nationals in digital skills [p521].",
+    "human": "correct",
+    "note": "Correctly confirms that EU movers outperform nationals in digital skills in all five specified countries.",
+    "human_v1": "correct",
+    "facts": ["yes, EU movers outperformed nationals in those five countries"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "259",
+    "bucket": "text",
+    "question": "Name the live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers.",
+    "reference": "The live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers is called 'badanti'.",
+    "answer": "The live-in care setup in Italy that highlights the mix of legal and illegal work for domestic workers is referred to as \"badanti\" [p166].",
+    "human": "correct",
+    "note": "Correctly identifies the live-in care setup as badanti.",
+    "human_v1": "correct",
+    "facts": ["badanti"],
+    "present": 1,
+    "contradiction": false
+  },
+  {
+    "query_id": "84",
+    "bucket": "text",
+    "question": "List the EU countries where minimum wage non-compliance is particularly high and identify the vulnerable worker groups most affected in those countries.",
+    "reference": "High minimum wage non-compliance (>8% of the workforce) is reported in Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, and Sweden. Using hourly wages, high rates are also observed in Bulgaria, Croatia, Cyprus, Luxembourg, and Portugal. Vulnerable groups most affected include young people, unskilled workers, women, part-time and fixed-term workers, employees in smaller firms, and those in agriculture, construction, and services.",
+    "answer": "The EU countries where minimum wage non-compliance is particularly high include Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, and Sweden [p797]. The vulnerable worker groups most affected by non-compliance are young people, unskilled workers, women, part-time workers, and those employed in smaller firms [p797].",
+    "human": "partial",
+    "note": "Correctly lists the eight countries with more than 8% non-compliance. Does not establish the separate hourly-wage country list, the complete vulnerable worker groups, or the affected sectors.",
+    "human_v1": "correct",
+    "facts": [
+      "list (>8% non-compliance): Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, Sweden",
+      "list (hourly-wage measure): Bulgaria, Croatia, Cyprus, Luxembourg, Portugal",
+      "groups: young people, unskilled workers, women, part-time and fixed-term workers, smaller-firm employees",
+      "sectors: agriculture, construction, services"
+    ],
+    "present": 1,
+    "contradiction": false
+  }
 ]
