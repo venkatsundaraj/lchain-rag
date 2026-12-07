@@ -5,9 +5,12 @@ import anthropic
 
 JUDGE_MODEL = "claude-sonnet-5-5"
 GEN = Path('vidore_gen')
-FACTS = json.loads((GEN / "b0_facts.json").read_text())
+# facts generated from the reference answer
+FACTS = json.loads((GEN / "facts_gpt-4o_v2.json").read_text())
+# facts graded against generated answer
 ROWS = json.loads((GEN / "b0_labels.json").read_text())
-OUT = GEN / f"b0_judge_{JUDGE_MODEL}.jsonl"
+
+OUT = GEN / f"b0_judge_{JUDGE_MODEL}_v2facts.jsonl"
 
 
 TOOL = {"name": "grade", "description": "Record the grade.", "input_schema": {

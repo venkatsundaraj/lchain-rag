@@ -1,0 +1,1718 @@
+{
+ "_model": "gpt-4o",
+ "_rules": "Turn a reference answer into a list of key facts used to grade other answers.\n1. Use only the reference answer. Never add knowledge.\n2. Keep only facts that answer the question. Leave out context the question does not ask about (data sources, methods, side dates).\n3. One assertion per fact. Split \"X and Y\" into two facts, unless it is a list the question asks for.\n4. A list the question asks for (countries, groups, measures) is ONE fact, written \"list: a, b, c\".\n5. Keep numbers, units, years and names exactly as written.\n6. Short phrases, not sentences. Usually 1 to 6 facts.\n7. If the reference says the documents do not contain the answer, return one fact saying so.",
+ "0": [
+  "Job stability gap between mobile EU workers and nationals narrowed from 2018 to 2023.",
+  "Use of temporary contracts declined more for EU movers than for nationals.",
+  "Temporary contracts for EU movers declined from 19% to 14%.",
+  "Temporary contracts for nationals declined from 14% to 11%.",
+  "Difference in temporary contract usage between EU movers and nationals reduced from 5 to 3 percentage points."
+ ],
+ "1": [
+  "higher retention rates",
+  "improved life expectancy",
+  "better health",
+  "increased educational attainment",
+  "policy changes to retirement systems",
+  "growing share of less physically demanding jobs in the service sector"
+ ],
+ "2": [
+  "Change in reporting procedures",
+  "EU Portal for road transport posting declarations became compulsory on February 2, 2022",
+  "Road freight transport postings reported separately",
+  "Drop in total number of postings reported for Germany"
+ ],
+ "3": [
+  "list: Germany (DE), Spain (ES), Austria (AT), France (FR) for highly educated movers (ISCED 5-8)",
+  "list: Italy (IT), Germany (DE), Spain (ES), Austria (AT), Switzerland (CH), France (FR) for low educated movers (ISCED 0-2)"
+ ],
+ "4": [
+  "estimated skilled labor needs for EU green transition by 2030: 130,000 to 145,000"
+ ],
+ "5": [
+  "Rise in telework since 2019 influenced worker well-being in the EU.",
+  "Benefits: increased autonomy and flexibility.",
+  "Challenges: 'always-on' culture, negative effects on work-life balance, mental health, and well-being.",
+  "EU policies: right to disconnect.",
+  "List: Ireland, France, Spain, Belgium, Italy have implemented or amended telework legislation."
+ ],
+ "6": [
+  "Income distribution back to 2010 level by 2023",
+  "Slight decline in top distribution",
+  "Impact of swift and effective policy responses in the EU",
+  "Relation to COVID-19 crisis",
+  "Relation to high cost-of-living"
+ ],
+ "7": [
+  "Difference in labor productivity growth between EU and US in Q4 2024 is 1.6 percentage points."
+ ],
+ "8": [
+  "average length of a posting for a worker in the European Union: approximately 115 days"
+ ],
+ "9": [
+  "Variation in per-person training costs influenced by national labor costs.",
+  "Variation in per-person training costs influenced by existing level of renewable energy capacity.",
+  "Higher labor costs lead to higher re-training costs.",
+  "Lower existing renewable capacity leads to higher re-training costs.",
+  "Lower labor costs lead to lower re-training costs.",
+  "Higher existing renewable capacity leads to lower re-training costs."
+ ],
+ "10": [
+  "Voucher schemes have demonstrated a significant impact in formalization.",
+  "The effects of tax incentives have been more mixed."
+ ],
+ "11": [
+  "The index does not show wealthier regions face greater risk than poorer regions.",
+  "Vulnerability is driven by a high concentration of polluting industries."
+ ],
+ "12": [
+  "High-digital-intensity occupations: higher share of young workers (15-29 years old)",
+  "High-digital-intensity occupations: lower share of older workers (55-64 years old)",
+  "Green occupations: lower share of young workers",
+  "Green occupations: higher share of older workers (45-55 and 56+ years old)"
+ ],
+ "13": [
+  "list: Administrative and support service activities (4.3%), Accommodation and food service activities (3.8%), Construction (3.8%), Professional, scientific, and technical activities (3.7%), Information and communication (3.4%), Mining and quarrying (1.2%), Water supply, sewage, waste management, and remediation activities (1.8%), Electricity, gas, steam, and air conditioning supply (1.8%)"
+ ],
+ "14": [
+  "Gendered education choices",
+  "Women underrepresented in STEM fields",
+  "Persistent occupational segregation",
+  "Women funneled into non-technical roles",
+  "Jobs at higher risk of automation",
+  "Green jobs with low digital skills taken by men"
+ ],
+ "15": [
+  "Employment disparities in Belgium: 24 pps",
+  "Employment disparities in the Netherlands: 24 pps",
+  "Employment disparities in Germany: 22 pps"
+ ],
+ "16": [
+  "Gender disparities in technical and digital occupations.",
+  "Limited access to training for women.",
+  "Greater exposure to automation for women.",
+  "Impedes long-term adaptability of the labor market."
+ ],
+ "17": [
+  "Gender disparities create a skills mismatch in the EU labor market.",
+  "Women make up 26.7% of the total energy workforce in 2023.",
+  "Women are underrepresented in technical and managerial roles.",
+  "The transition creates employment gains in male-dominated sectors like construction and waste management.",
+  "The transition leads to job losses in male-dominated sectors like mining.",
+  "Female workers are displaced from traditionally female-dominated manufacturing sectors."
+ ],
+ "18": [
+  "Quality of employment",
+  "Adequacy of wages",
+  "EU movers in-work poverty risk 13% in 2022",
+  "Nationals in-work poverty risk 8% in 2022",
+  "Trend persisted from 2017-2022"
+ ],
+ "19": [
+  "Proactive, collaborative strategy",
+  "Innovation serves workers' needs",
+  "Worker participation in technology implementation",
+  "Co-production of research with workers and industry",
+  "Emphasis on physical and psychological well-being"
+ ],
+ "20": [
+  "skill gaps",
+  "workforce adaptation to the green transition",
+  "demographic composition",
+  "re-skilling or up-skilling",
+  "interplay between decline of other sectors and expansion of green sector"
+ ],
+ "21": [
+  "Adult participation in learning highest among tertiary-educated: 65.7%",
+  "Adult participation in learning lowest among lower-educated: 25.1%"
+ ],
+ "22": [
+  "EU/EFTA inflows increased from 859,000 to 976,000",
+  "EU/EFTA net inflows increased from 296,000 to 358,000",
+  "Third-country nationals inflows increased from 1,426,000 to 3,324,000",
+  "Third-country nationals net flows increased from 556,000 to 2,456,000",
+  "Both EU citizens and third-country nationals experienced substantial increases in inflows and net mobility"
+ ],
+ "23": [
+  "Digital-intensive occupations have lower job strain.",
+  "Digital-intensive occupations have higher job security.",
+  "Digital-intensive occupations have more predictable pay.",
+  "Digital-intensive occupations often have permanent contracts.",
+  "Digital-intensive occupations report higher access to training.",
+  "Green economy-focused jobs experience higher job strain.",
+  "Green economy-focused jobs have lower earnings predictability.",
+  "Green economy-focused jobs have fewer training opportunities.",
+  "Green economy-focused jobs are more male-dominated.",
+  "Green economy-focused jobs offer less job flexibility."
+ ],
+ "24": [
+  "Public employment services support green transition by implementing training programs.",
+  "Public employment services support green transition by creating green jobs.",
+  "Public employment services support green transition by collaborating with experts.",
+  "Challenges in supporting green transition include defining green jobs.",
+  "Public employment services attract third-country workers by focusing on work permits.",
+  "Public employment services attract third-country workers through labour market tests.",
+  "Public employment services attract third-country workers via recruitment under bilateral agreements.",
+  "Challenges in attracting third-country workers include administrative tasks and labour market intelligence."
+ ],
+ "25": [
+  "Russian invasion of Ukraine triggered a sharp surge in TCN inflows in 2022 (+133% vs 2021)",
+  "Impact especially visible in Central Europe",
+  "Poland became a primary entry and transit country",
+  "Poland hosted about 957,505 Ukrainians",
+  "Czechia's net mobility swung from −24,000 in 2021 to +202,000 in 2022",
+  "Western Europe received many arrivals",
+  "Germany among the main destinations in Western Europe",
+  "Germany one of the countries with the highest numbers of people under temporary protection"
+ ],
+ "26": [
+  "inequitable parental leave policies",
+  "strong labour markets with high demand for part-time work",
+  "36% of employed female EU movers work part-time",
+  "8% of employed male EU movers work part-time",
+  "28 percentage point difference in part-time work prevalence"
+ ],
+ "27": [
+  "EU's employment rate target for 2030 is at least 78%"
+ ],
+ "28": [
+  "Nine EU countries ratified ILO Convention C189 by 2024."
+ ],
+ "29": [
+  "list: Bulgaria, Romania, Italy, Spain, Greece",
+  "Part-time work is often a necessity rather than a choice"
+ ],
+ "30": [
+  "Education and skills: Low tertiary education, early leaving, weak training, digital gaps",
+  "Employment: High rates of part-time and fixed-term contracts",
+  "Occupations: Overrepresentation in lower-wage sectors like care, hospitality, manual work",
+  "Age: Youth unemployment, lower activity rates among older workers",
+  "Housing: High housing cost overburden",
+  "Poverty: Higher rates of AROPE, AROP, SMSD, in-work poverty, low work intensity"
+ ],
+ "31": [
+  "Strong nominal wage growth in 2023",
+  "High inflation initially outpaced wage growth",
+  "Decline in real wages initially",
+  "Drop in inflation",
+  "Rebound in real wages by mid-2024"
+ ],
+ "32": [
+  "Sweden's 20-34 age group increased from 3k to 15k.",
+  "Sweden's 35-49 age group remained stable.",
+  "Slovenia's 20-34 age group decreased from 12k to 1k.",
+  "Slovenia's 35-49 age group increased from 5k to 1k.",
+  "Switzerland's 20-34 age group rose from 40k to 50k.",
+  "Switzerland's 35-49 age group increased from 21k to 27k."
+ ],
+ "33": [
+  "Projected increase in economically active older people in the EU by 2030 is 8.8 million."
+ ],
+ "34": [
+  "Declining PISA scores impact long-term economic growth in the EU.",
+  "Decline in basic skills performance risks future labor productivity.",
+  "Decline in basic skills performance risks wage development.",
+  "Decline in basic skills performance risks competitiveness.",
+  "Challenges equity and excellence in EU education systems."
+ ],
+ "35": [
+  "AI-exposed occupations are broadly gender-balanced (52% women).",
+  "Women underrepresented in high AI exposure roles (finance, mathematics, statistics).",
+  "AI system development and maintenance is male-dominated.",
+  "Women concentrated in lower digital intensity jobs.",
+  "Women more exposed to automation impacts.",
+  "Women hold 28% of green jobs.",
+  "Men dominate STEM, digital, and green fields."
+ ],
+ "36": [
+  "increase in cross-border workers",
+  "increase in postings"
+ ],
+ "37": [
+  "High part-time employment rates correlate with lower underemployment among part-time workers.",
+  "Part-time work is often a voluntary choice in these countries.",
+  "Reflects a flexible labor market accommodating work-life balance preferences."
+ ],
+ "38": [
+  "female employment rate in the European Union in 2023 is 70.2%"
+ ],
+ "39": [
+  "Reliability of Eurostat's data influences labor mobility trends in Ireland.",
+  "Data reliability warnings affect sectoral mobility results.",
+  "Small sample sizes affect sectoral mobility results."
+ ],
+ "40": [
+  "Luxembourg's employee compensation below 3.2%",
+  "Wage growth trends in Eastern European countries higher than Luxembourg's"
+ ],
+ "41": [
+  "10 years"
+ ],
+ "42": [
+  "Central Eastern European countries: high wage growth, lower productivity growth",
+  "Southern European countries: moderate wage growth, improved cost competitiveness"
+ ],
+ "43": [
+  "In the EU, male-dominated occupations in green high-demand jobs have men comprising approximately 73% of the workforce.",
+  "In green new and emerging jobs, men comprise approximately 65% of the workforce."
+ ],
+ "44": [
+  "Older workers dominate key industries.",
+  "Older workers are less likely to change sectors.",
+  "Older workers are less likely to receive retraining.",
+  "Creates a critical skills gap.",
+  "Creates a labor bottleneck.",
+  "Hinders the shift to a green economy."
+ ],
+ "45": [
+  "75% or more of workers aged 25 to 55 in future-oriented occupations with higher digital skills",
+  "Higher proportion of workers aged 56 and up in less digitally intensive future-oriented occupations",
+  "Less digitally intensive occupations include green, emerging, and enhanced jobs",
+  "Jobs with higher digital skills are largely male-dominated",
+  "Certain green jobs are largely male-dominated",
+  "Jobs with medium to low digital skills intensity have a higher proportion of women"
+ ],
+ "46": [
+  "labor hoarding",
+  "labor force participation rate"
+ ],
+ "47": [
+  "EU's unemployment rate dropped to 5.7% in February 2025",
+  "tighter labour market than in 2023"
+ ],
+ "48": [
+  "upskilling and reskilling through the European Skills Agenda",
+  "increasing labor force participation among underrepresented groups",
+  "improving working conditions to retain talent",
+  "attracting talent from outside the EU through the new EU Talent Pool"
+ ],
+ "49": [
+  "list: Denmark, Poland, Netherlands, Belgium, Estonia",
+  "Denmark abolished mandatory retirement ages",
+  "Poland abolished mandatory retirement ages",
+  "Netherlands 'vacancies for all ages' initiative",
+  "Belgium validates previous experience through training providers",
+  "Estonia validates previous experience through training providers"
+ ],
+ "50": [
+  "In 2023, EU movers had a 14% share of fixed-term contracts.",
+  "In 2023, third-country nationals had a 24% share of fixed-term contracts.",
+  "List: Netherlands (EU 16% vs. TCN 20%), Austria (EU 13% vs. TCN 25%), Cyprus (EU 4% vs. TCN 28%), Greece (EU 2% vs. TCN 26%), Sweden (EU 90% vs. TCN 84%), Luxembourg (EU 85% vs. TCN 78%)"
+ ],
+ "51": [
+  "Pension changes in France support higher labour market engagement for people aged 55–68 by 2030.",
+  "Pension changes in Sweden support higher labour market engagement for people aged 55–68 by 2030.",
+  "Raising statutory retirement ages.",
+  "Reforms to limit early retirement."
+ ],
+ "52": [
+  "10 percentage points difference in permanent contract rates in 2023"
+ ],
+ "53": [
+  "Green jobs facing labor shortages: highest job strain (48%)",
+  "Green jobs facing labor shortages: lowest earnings predictability",
+  "Digital-intensive roles: lowest job strain (16%)",
+  "Digital-intensive roles: highest earnings predictability"
+ ],
+ "54": [
+  "76% of workers in AI-exposed occupations have permanent contracts",
+  "EU average of permanent contracts is 69.7%"
+ ],
+ "55": [
+  "Employment rates among older workers (55-64 years old) in the EU vary significantly.",
+  "In 2023, rates were above 70% in countries including Czechia, Denmark, Germany, Estonia, Latvia, the Netherlands, Finland, and Sweden.",
+  "In 2023, rates were below 55% in Greece, Croatia, Luxembourg, Romania, and Slovenia."
+ ],
+ "56": [
+  "EU citizens working abroad have better labor market integration than TCNs.",
+  "EU citizens working abroad have higher employment rates than TCNs.",
+  "EU citizens working abroad have better access to stable employment than TCNs.",
+  "Both EU citizens working abroad and TCNs face a significant share of part-time contracts.",
+  "Both EU citizens working abroad and TCNs face a significant share of fixed-term contracts.",
+  "TCNs are more likely to work part-time than EU citizens working abroad.",
+  "TCNs have the highest share of fixed-term contracts among the three groups."
+ ],
+ "57": [
+  "decline of 42.8 million people by 2070"
+ ],
+ "58": [
+  "10% of Estonia's nurse population working in other EU or EFTA member states"
+ ],
+ "59": [
+  "High training participation in AI-exposed occupations",
+  "Nearly half in AI-exposed occupations receive employer-provided training",
+  "Over 50% in AI-exposed occupations receive on-the-job training",
+  "Low training participation in traditional service industries",
+  "Minority in traditional service industries received training in the past four weeks",
+  "34% of EU workers receive employer-funded training",
+  "41% of EU workers engage in on-the-job training"
+ ],
+ "60": [
+  "No uniform interest across all EU regions in adopting Individual Learning Accounts",
+  "2 out of 31 PES supporting ILA roles",
+  "Only a few have begun introducing ILA schemes",
+  "Adoption varies significantly across Member States"
+ ],
+ "61": [
+  "Male dominance in high-skill, future-oriented occupations",
+  "Higher digital skills intensity in certain green jobs",
+  "Women prevalent in medium to low digital skills intensity occupations",
+  "Promote women's access to high-skill sectors",
+  "Strengthen training",
+  "Ensure balanced representation in AI-exposed occupations",
+  "EU's 2024 Action Plan focuses on inclusion, skills training, improved working conditions, and attracting foreign talent"
+ ],
+ "62": [
+  "The gap in fixed-term employment rates between EU movers and nationals decreased between 2018 and 2023.",
+  "The gap narrowed from 5 percentage points to 3 percentage points."
+ ],
+ "63": [
+  "Increase in third-country nationals",
+  "Attributed to Russia's war of aggression against Ukraine"
+ ],
+ "64": [
+  "Greece employment rate increased by 5.3 percentage points from 56.5% in 2019 to 61.8% in 2023.",
+  "Portugal employment rate increased by 2.0 percentage points from 70.5% in 2019 to 72.5% in 2023."
+ ],
+ "65": [
+  "publishing news items",
+  "disseminating a newsletter",
+  "producing a podcast (PESPod)",
+  "PES Knowledge Centre",
+  "2024: 13 news items",
+  "2024: 4 newsletters",
+  "2024: 3 PESPod episodes"
+ ],
+ "66": [
+  "Netherlands: full-time employment grew from 0% to 38% (2018-2023)",
+  "Italy: full-time employment decreased from 100% to 69% (2018-2023)",
+  "Opposing employment trends in Netherlands and Italy"
+ ],
+ "67": [
+  "Widening power imbalance between companies and workers",
+  "Enabling invasive data collection through algorithmic management",
+  "AI acts as a 'new competitor' for human labor",
+  "Reduces workers' bargaining power",
+  "Creates new categories of vulnerable workers",
+  "'Invisible' AI workers exposed to damaging content",
+  "Polarizes the job market",
+  "Unskilled workers at high risk of joblessness"
+ ],
+ "68": [
+  "Prevalence of undeclared work in non-care domestic tasks is higher than in care-related services across European countries.",
+  "In Austria and Germany, estimated share of undeclared workers is 90% or more in the non-care sector.",
+  "Number of undeclared workers is significantly lower in care-related services."
+ ],
+ "69": [
+  "Estonia focuses on reforming doctoral studies with junior researcher and industrial PhD schemes.",
+  "Estonia established the Seal of Excellence for postdoctoral grants.",
+  "Slovenia implemented a labour market reform in 2013 for combining full-time and part-time research positions.",
+  "Germany established the tenure-track professorship as a career path.",
+  "Germany's Federal Programme for Female Professors targets underrepresentation of women."
+ ],
+ "70": [
+  "boosting labour productivity",
+  "activating untapped labour force potential",
+  "list: women, youth, older workers",
+  "investing in education to raise participation rates",
+  "leveraging migration"
+ ],
+ "71": [
+  "Sector-to-sector transitions in EU transforming sectors",
+  "Outward mobility dipped in 2015",
+  "Outward mobility rose by 2019",
+  "Younger workers more mobile",
+  "Younger workers more active in training",
+  "Energy-intensive industries more stable",
+  "Fewer exits to inactivity or unemployment in energy-intensive industries",
+  "Mining declined steadily",
+  "Construction expanded",
+  "Transport expanded",
+  "Renewables expanded",
+  "Demand for re-skilling and new competencies"
+ ],
+ "72": [
+  "32% of EU employment",
+  "future-oriented occupations",
+  "2021"
+ ],
+ "73": [
+  "list: France, Italy",
+  "France 13%",
+  "Italy approximately 18%"
+ ],
+ "74": [
+  "list: Belgium, Germany, Spain, Finland, Ireland, Italy, Malta, Portugal, Sweden"
+ ],
+ "75": [
+  "Nine EU countries have ratified ILO Convention C189.",
+  "Eight EU countries provide domestic workers with the same labour and social protection as other workers."
+ ],
+ "76": [
+  "AI-exposed occupations have lower job strain than EU average",
+  "Labour-shortage occupations have higher job strain",
+  "Higher AI exposure and digital skills correlate with highest training received",
+  "Labour-shortage occupations report training in preceding four weeks"
+ ],
+ "77": [
+  "list: Denmark, Germany, the Netherlands, Austria",
+  "Denmark transition rate more than 30%",
+  "list: Bulgaria, Greece, Romania, Slovakia",
+  "Lagging countries transition rate below 10%"
+ ],
+ "78": [
+  "Reduction in EU's workforce decline by 2.8 percentage points",
+  "Decrease of 5.9 million people by 2070"
+ ],
+ "79": [
+  "pre-primary/primary: 34%",
+  "secondary: 36.8%",
+  "tertiary: 16.6%"
+ ],
+ "80": [
+  "list: Ukrainians",
+  "Ukrainians largest group in Belgium, Lithuania, the Netherlands, Austria",
+  "Most postings from companies in Poland and Lithuania",
+  "Poland reports 60% of TCNs sent from non-EU company",
+  "list: construction, manufacturing, IT, professional services, international road transport"
+ ],
+ "81": [
+  "35.5% in 2023"
+ ],
+ "82": [
+  "list: Denmark, Austria",
+  "list: Belgium, Luxembourg"
+ ],
+ "83": [
+  "uneven geographical distribution of the healthcare workforce",
+  "graduates may not relocate to countries with shortages"
+ ],
+ "84": [
+  "list: Germany, Spain, Italy, Cyprus, Lithuania, Hungary, Portugal, Sweden",
+  "list: Bulgaria, Croatia, Cyprus, Luxembourg, Portugal",
+  "list: young people, unskilled workers, women, part-time and fixed-term workers, employees in smaller firms, those in agriculture, construction, services"
+ ],
+ "85": [
+  "Movement of workers from declining sectors to growing sectors.",
+  "Declining sectors: mining and quarrying.",
+  "Growing sectors: renewable energy, construction, manufacturing.",
+  "Need for new skills.",
+  "Up-skilling and re-skilling of the workforce.",
+  "Investment in education and training.",
+  "Policy support and social investments."
+ ],
+ "86": [
+  "36% of female EU movers work part-time in 2023",
+  "8% of male EU movers work part-time in 2023",
+  "28 pps gender gap in part-time employment among EU movers",
+  "Greater gap than 20 pps difference for nationals",
+  "Influenced by inequitable parental leave policies",
+  "Influenced by strong labor markets with high demand for part-time work",
+  "Part-time work demand in female-dominated industries"
+ ],
+ "87": [
+  "Yes, contingent on resolving public sector skills shortages in clean energy."
+ ],
+ "88": [
+  "AI-exposed roles have a 4 percentage point higher incidence of permanent employment compared to the overall EU average."
+ ],
+ "89": [
+  "ageing population",
+  "rising education levels",
+  "increasing women's participation",
+  "migration",
+  "retirement policies",
+  "policy interventions: extending working life, harnessing labor potential of women, investing in skills"
+ ],
+ "90": [
+  "Underemployment among part-time workers in the EU is influenced by gender and household status.",
+  "Most underemployed part-time workers are women.",
+  "Most underemployed part-time workers are middle-aged.",
+  "Most underemployed part-time workers are domestic-born.",
+  "Most underemployed part-time workers are without young children.",
+  "Underemployment is more common among young part-time workers.",
+  "Underemployment is more common among migrant part-time workers.",
+  "Underemployment is more common among single part-time workers.",
+  "Underemployment is more common among part-time workers with lower educational attainment.",
+  "Difficulties in finding a full-time job is the most common reason for underemployment.",
+  "Need to combine paid work with care responsibilities or education also influences underemployment.",
+  "Probability of underemployment is lower among women, older workers, and people living with partners.",
+  "Probability of underemployment is higher among younger workers, migrants, and those with lower educational attainment.",
+  "Differences in underemployment cannot be fully explained by occupational and sectoral patterns of employment."
+ ],
+ "91": [
+  "Job displacement for male and low-skilled workers",
+  "Widening digital divide",
+  "Low education and migrants struggle with new skill requirements",
+  "Algorithmic management leads to worker surveillance",
+  "Algorithmic management leads to job insecurity"
+ ],
+ "92": [
+  "64.1% of the EU labour force increase in 2023 was due to non-EU citizens."
+ ],
+ "93": [
+  "Mobile EU workers have a 27% AROPE rate.",
+  "Nationals have a 19% AROPE rate.",
+  "Third-country nationals have a 46% AROPE rate.",
+  "EU movers have an 8% severe material and social deprivation rate.",
+  "Nationals have a 6% severe material and social deprivation rate.",
+  "EU movers have a 19% housing cost overburden rate.",
+  "Nationals have an 8% housing cost overburden rate.",
+  "Third-country nationals have a 26% housing cost overburden rate."
+ ],
+ "94": [
+  "framework for performance improvement",
+  "systematic comparison",
+  "peer-to-peer learning",
+  "mutual assessment",
+  "identify weaknesses",
+  "share best practices",
+  "implement tangible improvements",
+  "common Benchlearning Manual",
+  "Excellence Model",
+  "adoption of e-services",
+  "adoption of AI",
+  "adoption of digital platforms",
+  "knowledge exchange",
+  "self-assessment"
+ ],
+ "95": [
+  "employment rate for tertiary education in EU 2023: 87.6%",
+  "employment rate for low-skilled workers in EU 2023: 58.7%"
+ ],
+ "96": [
+  "high union density",
+  "male-dominated workforces",
+  "older worker profiles",
+  "low training participation",
+  "stable and well-paid jobs",
+  "geographic barriers",
+  "skill mismatches with greener sectors"
+ ],
+ "97": [
+  "Emphasis on digital and green competencies reflects economic and technological transformations.",
+  "Green transition impacts skills required and types of jobs available.",
+  "Digital transformation integrated into PES services.",
+  "AI tools supplement human judgment in career guidance.",
+  "Trend of digitalization and need for new skills in labor market."
+ ],
+ "98": [
+  "Male-dominated industries",
+  "Women make up 20% of workforce in 'transforming sectors'",
+  "Women make up 26.7% of total energy workforce",
+  "Women less likely to transition within same industry",
+  "Women more likely to drop out due to caring responsibilities",
+  "Low participation in mining, construction, energy-intensive sectors",
+  "Increasing women's employment important for balanced workforce"
+ ],
+ "99": [
+  "Employment growth rate for older workers (55-64) in 2023: 3.7%",
+  "Employment growth rate for youth (15-24) in 2023: 2.3%"
+ ],
+ "100": [
+  "1.1 to 1.4 billion EUR by 2030"
+ ],
+ "101": [
+  "Countries with higher education investments have higher re-employment rates among older workers in the EU."
+ ],
+ "102": [
+  "list: Poland, Spain, Italy, Portugal"
+ ],
+ "103": [
+  "mix of job creation and job loss",
+  "sectoral transitions",
+  "up-skilling and re-skilling",
+  "net inflow of workers into construction and energy",
+  "employment declines in mining",
+  "need for new skills",
+  "145,000 additional skilled workers needed by 2030 for wind and solar energy",
+  "skill gap due to lagging training and education",
+  "older workers receive less training",
+  "workforce heavily male-dominated",
+  "need for more inclusive practices"
+ ],
+ "104": [
+  "workers with disabilities",
+  "low-skilled workers",
+  "regions with high reliance on fossil fuels",
+  "regions with emissions-intensive industries"
+ ],
+ "105": [
+  "Portugal legal safeguards: 2023 Labour Code amendments criminalizing undeclared domestic work",
+  "Many workers in Portugal remain outside full protection with limited benefits",
+  "Hungary caregivers largely unprotected, unmonitored, and often exploited",
+  "Social protection shortfalls in both countries from undeclared work",
+  "Social protection shortfalls in both countries from employer non-compliance",
+  "Social protection shortfalls in both countries from limited access to benefits"
+ ],
+ "106": [
+  "Increasing labor force participation among underutilized groups could help mitigate the loss.",
+  "Does not confirm full offset of 2 million workers loss by 2040."
+ ],
+ "107": [
+  "Labour market investments increase labour productivity.",
+  "Labour market investments help regions with low GDP per capita catch up.",
+  "Housing investments reduce poverty risks.",
+  "Housing investments narrow divergence across countries."
+ ],
+ "108": [
+  "Underemployment among younger workers (20-34) is higher than among older workers (55-64) in the EU labor market."
+ ],
+ "109": [
+  "In Austria and France, regional income gaps became smaller.",
+  "In Czechia and Sweden, regional income gaps grew bigger.",
+  "Austria and France showed income convergence.",
+  "Czechia and Sweden showed income divergence."
+ ],
+ "110": [
+  "decline in underemployment among part-time workers in the EU from 2013 to 2023",
+  "proportion of underemployed part-time workers decreased from around 30% in 2013 to less than 20% in 2023"
+ ],
+ "111": [
+  "Declared care workers have formal contracts.",
+  "Declared care workers have social security coverage.",
+  "Declared care workers have paid leave.",
+  "Declared care workers have employment stability.",
+  "Declared care workers have training opportunities.",
+  "Undeclared care workers lack legal protection.",
+  "Undeclared care workers lack access to pension and social security.",
+  "Undeclared care workers lack sick leave benefits.",
+  "Undeclared care workers have unstable income."
+ ],
+ "112": [
+  "list: 5152, 5162, 5322, 9111"
+ ],
+ "113": [
+  "ILAs support skills development in Europe",
+  "ILAs improve career guidance in Europe",
+  "ILAs are part of the EU's transition to a digital economy",
+  "ILAs are part of the EU's transition to a green economy",
+  "ILAs address labor market challenges",
+  "ILAs address skill shortages"
+ ],
+ "114": [
+  "Real wages in the EU had not fully returned to pre-pandemic levels as of mid-2024.",
+  "Real wages were 1.1% below pre-pandemic levels on average across Member States."
+ ],
+ "115": [
+  "list: Employment rate, Unemployment rate, Youth unemployment rate, NEET rate, AROPE rate, AROPE rate of children, Housing cost overburden, Adult participation in learning, Tertiary education attainment"
+ ],
+ "116": [
+  "Voucher systems are more effective in reducing undeclared domestic work.",
+  "Voucher systems simplify formal employment.",
+  "Voucher systems make formal employment more affordable.",
+  "Voucher systems have broader coverage.",
+  "Voucher systems tend to be fairer.",
+  "Voucher systems face challenges reaching low-income families.",
+  "Tax incentives primarily benefit wealthier households.",
+  "Tax incentives have a limited impact on reducing undeclared work.",
+  "Tax incentives have a regressive effect on employing households."
+ ],
+ "117": [
+  "Collaborative initiatives between PES, employers, and private partners in 2024.",
+  "Focus on building resilient and stable workforces.",
+  "Strategic, data-driven approaches.",
+  "Generate insights into workforce needs.",
+  "Proactively support labor market transitions.",
+  "Co-designing training pathways.",
+  "Enhancing job matching systems.",
+  "Leveraging digital tools for sectoral shifts.",
+  "Advancing skills development.",
+  "Promoting cross-border recognition of qualifications.",
+  "Investing in capacity-building within PES."
+ ],
+ "118": [
+  "Increase in long-term mobility inflows to EU countries in 2022 outweighed decrease in outflows compared to 2021."
+ ],
+ "119": [
+  "EU movers migrate to Member States with high-income levels.",
+  "EU movers have a higher EU-wide median income than nationals.",
+  "Income growth of EU movers within each country is slower than that of nationals."
+ ],
+ "120": [
+  "10.4% annual increase in ICT specialist employment"
+ ],
+ "121": [
+  "use of artificial intelligence",
+  "use of digital matching tools",
+  "use of Individual Learning Accounts",
+  "use of online counselling",
+  "use of digital communication channels like LinkedIn and podcasts",
+  "services more data-driven",
+  "services more personalized",
+  "services more inclusive",
+  "improved labour market intelligence",
+  "stronger cooperation with partners",
+  "increased efficiency through Benchlearning",
+  "increased efficiency through digital benchmarking across Member States"
+ ],
+ "122": [
+  "Spain"
+ ],
+ "123": [
+  "Predominantly male workforce",
+  "Women make up 20% of workforce",
+  "Age distribution skewed towards 30-50",
+  "Median age 43 years in mining sector",
+  "Need for re-skilling and up-skilling",
+  "Lower participation in training than EU average",
+  "Lower sectoral mobility among older workers",
+  "Regional disparities in training rates"
+ ],
+ "124": [
+  "list: Spain, France, Italy",
+  "TCNs have 24% fixed-term contracts",
+  "Nationals have 11% to 14% fixed-term contracts",
+  "TCNs work more on fixed-term contracts than nationals",
+  "TCNs work more on part-time contracts than nationals",
+  "Less stable employment for TCNs",
+  "Higher in-work poverty risk for TCNs",
+  "Slows labour market integration for TCNs in the EU"
+ ],
+ "125": [
+  "Social investment in early childhood education and care improves labor market participation of parents.",
+  "Social investment narrows gender employment gaps.",
+  "Social investment narrows gender pay gaps.",
+  "Social investment strengthens skills.",
+  "Social investment increases labor market participation.",
+  "Social investment prevents exclusion."
+ ],
+ "126": [
+  "less digitally intensive green new and emerging occupations",
+  "enhanced occupations",
+  "occupations with higher digital skills intensity"
+ ],
+ "127": [
+  "transdisciplinary approach covering education, social protection, taxation, immigration, regional development",
+  "promoting inclusive skills development",
+  "reducing labour inequalities",
+  "ensuring equitable access to technology",
+  "focusing on vulnerable groups",
+  "supporting labour mobility",
+  "ensuring fair working conditions",
+  "providing social protection",
+  "fostering resilience",
+  "supporting just transitions",
+  "aligning economic growth with sustainability and social equity"
+ ],
+ "128": [
+  "Only Finland saw a fall in regional differences in tertiary education between 2007 and 2022."
+ ],
+ "129": [
+  "Principle 17 of the European Pillar of Social Rights"
+ ],
+ "130": [
+  "Cohabitation with a partner reduces likelihood of underemployment for part-time workers in the EU.",
+  "Individuals living with partners have lower probability of underemployment compared to singles."
+ ],
+ "131": [
+  "90-94% of EU healthcare movers were female",
+  "79-80% of national workers were female"
+ ],
+ "132": [
+  "list: Italy, Spain, Romania, Greece"
+ ],
+ "133": [
+  "Both female and male workers experience approximately the same level of higher occupational exposure to AI",
+  "Gender segregation persists in many future-oriented occupations",
+  "Gender segregation can affect the inclusivity of the digital transformation in the European Union"
+ ],
+ "134": [
+  "Expected to generate up to 2.5 million jobs",
+  "By 2030",
+  "In the EU",
+  "Under the European Green Deal"
+ ],
+ "135": [
+  "list: Belgium, Italy, Ireland"
+ ],
+ "136": [
+  "Year-on-year percentage growth in real wages for the EU in Q2-2024 was 2.4%."
+ ],
+ "137": [
+  "Increased productivity",
+  "Increased economic growth",
+  "Increased wages",
+  "Increased innovation",
+  "Decline in education levels leads to slower growth",
+  "Decline in education levels leads to reduced competitiveness",
+  "Decline in education levels leads to higher unemployment",
+  "Challenges include skill mismatch",
+  "Challenges include inequality",
+  "Investing in skills is crucial for future competitiveness",
+  "Investing in skills can mitigate demographic decline effects"
+ ],
+ "138": [
+  "Younger workers (25-54) show higher digital skills than older workers (55-64) in the EU.",
+  "64% of younger workers have at least basic digital skills.",
+  "44% of older workers have at least basic digital skills.",
+  "Older adults participate less in training (35.4%) compared to younger adults (46.6%).",
+  "Older adults complete fewer training hours.",
+  "Older adults cite health, cost, and availability as barriers to training.",
+  "Younger adults cite family reasons as barriers to training.",
+  "Older workers face fewer new digital technology exposures."
+ ],
+ "139": [
+  "Unequal access to digital technologies worsens disparities in the European labour market.",
+  "Deepens regional and social divides.",
+  "Limits SME competitiveness.",
+  "Excludes vulnerable groups from equal opportunities."
+ ],
+ "140": [
+  "Netherlands job vacancy level in 2024-Q4: 4.3%",
+  "Belgium job vacancy level in 2024-Q4: 4.1%"
+ ],
+ "141": [
+  "In 2023, Finland has a narrower gender employment gap than Sweden.",
+  "In 2021, Sweden had a narrower gender employment gap than Finland.",
+  "In 2022, Sweden had a narrower gender employment gap than Finland."
+ ],
+ "142": [
+  "Digital and green transitions affect vulnerable workers in Europe.",
+  "Transitions can deepen inequalities, unemployment, and social exclusion.",
+  "Need to anticipate future inequalities.",
+  "Address challenges faced by existing vulnerable workers.",
+  "Inclusivity must extend to people with disabilities.",
+  "Potential of open educational resources to widen access and diversify education."
+ ],
+ "143": [
+  "Denmark covers posted workers and self-employed persons",
+  "Netherlands covers posted workers and self-employed persons"
+ ],
+ "144": [
+  "Netherlands had a higher job vacancy rate than Poland in 2024"
+ ],
+ "145": [
+  "rise in proportion of EU movers with low education levels from 28% to 30%",
+  "2 percentage point increase"
+ ],
+ "146": [
+  "Recent training participation is lowest for workers in labour shortage jobs.",
+  "These occupations are at higher risk of being left behind in the digital transition.",
+  "Workers in these roles are a minority who report receiving training in the preceding four weeks."
+ ],
+ "147": [
+  "EU citizens' self-employment rate: 10% in 2018",
+  "EU citizens' self-employment rate: 4% in 2020",
+  "EU citizens' self-employment rate: 9% in 2022",
+  "EU citizens' self-employment rate: slightly below 9% in 2023",
+  "Third-country nationals' self-employment rate: 6% in 2020",
+  "Third-country nationals' self-employment rate: 9% in 2021",
+  "Third-country nationals' self-employment rate: 8% in subsequent years",
+  "EU citizens experienced significant fluctuations",
+  "Third-country nationals showed a stable and gradual increase"
+ ],
+ "148": [
+  "In EFTA countries, part-time employment is more prevalent among nationals than EU movers.",
+  "In Switzerland, 43% of nationals are employed part-time compared to 27% of EU movers.",
+  "In the Netherlands, 40% of nationals work part-time compared to 26% of EU movers.",
+  "In Austria, part-time employment rates are 31% for nationals and 29% for EU movers.",
+  "In Germany, part-time employment rates are 29% for nationals and 24% for EU movers.",
+  "In Greece, France, and Italy, EU movers have a higher share of part-time employment than nationals."
+ ],
+ "149": [
+  "The document does not provide sufficient details on Denmark's outreach methods or service delivery strategies.",
+  "The document does not provide sufficient details on Belgium-FOREM's outreach methods or service delivery strategies."
+ ],
+ "150": [
+  "The employment rate for individuals aged 20 to 64 in the EU in 2023 was 75.3%."
+ ],
+ "151": [
+  "The self-employment rate for domestic workers in Slovakia is 28%."
+ ],
+ "152": [
+  "ERA4FutureWork initiative launched by European Commission",
+  "Purpose: foster stakeholder dialogue and identify research and innovation priorities",
+  "Four workshops organized",
+  "Key areas: green transition and working life, digital world of work, twin transitions and vulnerable groups, future of work in EU public administrations",
+  "Policy brief highlights gaps in current R & I agenda"
+ ],
+ "153": [
+  "list: administrative and support service activities, accommodation and food service activities, construction, professional, scientific and technical activities, information and communication"
+ ],
+ "154": [
+  "lower sectoral mobility among older workers",
+  "reduced training participation among older workers",
+  "older workers less likely to transition between sectors",
+  "older workers receive least training in transforming industries",
+  "participation rates in education and training decrease with age"
+ ],
+ "155": [
+  "Gendered expectations and care roles",
+  "Part-time work is socially accepted for women",
+  "Men viewed as primary earners",
+  "Persistent stereotypes",
+  "Unequal division of unpaid work",
+  "Sectoral gender segregation",
+  "Most male part-timers desire longer hours"
+ ],
+ "156": [
+  "In Italy, native and foreign-born students experienced the same learning losses in reading and mathematics in the first two years after the COVID-19 pandemic's start.",
+  "By 2023, native students in Italy had greater learning loss in mathematics compared to migrant students.",
+  "Foreign-born students underperform significantly relative to their local-born peers in most countries.",
+  "Native-born students with parents born abroad are partially catching up."
+ ],
+ "157": [
+  "Financial benefits or payments to carers or care recipients",
+  "Can be unbound or bound"
+ ],
+ "158": [
+  "12% of older part-time workers are underemployed in the EU"
+ ],
+ "159": [
+  "decreasing financial distress across all income quartiles",
+  "financial distress declined to 15.7% by March 2025",
+  "financial distress remains significant among low-income households"
+ ],
+ "160": [
+  "EU GDP growth forecast 1.0% in 2024",
+  "Euro area GDP growth forecast 0.8% in 2024",
+  "Growth driven by wage and employment growth",
+  "Growth in households' disposable income",
+  "Boost in consumption"
+ ],
+ "161": [
+  "Officially documented number of domestic workers in the EU in 2023 is significantly lower than the actual figure."
+ ],
+ "162": [
+  "developing organizational practices to support implementation",
+  "learning from AI initiatives with a focus on innovation",
+  "reporting positive outcomes based on soft indicators",
+  "positioning AI tools as a supplement to human judgment",
+  "ensuring stakeholder involvement from leadership to end-users",
+  "balancing business priorities with legal/ethical requirements and explainability",
+  "transitioning from experimental AI to production-ready systems"
+ ],
+ "163": [
+  "list: Switzerland, Austria, Germany"
+ ],
+ "164": [
+  "The median age of miners in Poland is 41."
+ ],
+ "165": [
+  "Wage subsidies in Greece are helpful for long-term unemployed.",
+  "Boost employment for long-term unemployed.",
+  "Participants almost twice as likely to be employed after three years."
+ ],
+ "166": [
+  "In 2022, slightly less than 90% of youths aged 15–29 were employed, educated, or in training."
+ ],
+ "167": [
+  "Estonia presented reforms in doctoral training to the EU in 2024."
+ ],
+ "168": [
+  "decline in technological innovation and adoption",
+  "insufficient reallocation of capital and labour across firms",
+  "ageing workforce reducing risk-taking and human capital accumulation"
+ ],
+ "169": [
+  "EL total: 3999",
+  "EL breakdown sum: 3997",
+  "IT total: 34988",
+  "IT breakdown sum: 36313",
+  "LT total: 5806",
+  "LT breakdown sum: 4929"
+ ],
+ "170": [
+  "list: Bulgaria, Croatia, Poland, Romania, Slovakia"
+ ],
+ "171": [
+  "Younger workers (aged 16-24) had lower representation in residual green occupations of interest in the EU27 before 2021."
+ ],
+ "172": [
+  "EU movers and health workers in IT aged 35-39 decreased from 8 in 2018 to 6 in 2023.",
+  "EU movers and health workers in IT aged 55-59 decreased from 19 in 2018 to 16 in 2023."
+ ],
+ "173": [
+  "Percentage of females moving to Denmark in 2021: 38%",
+  "Percentage of females moving to Denmark in 2022: 40%",
+  "Increase in percentage of females moving to Denmark from 2021 to 2022"
+ ],
+ "174": [
+  "25% of posted workers to France were TCNs in 2022"
+ ],
+ "175": [
+  "Women do significantly more unpaid care work than men.",
+  "92% of women are regular carers.",
+  "81% of women are daily carers.",
+  "68% of men are regular carers.",
+  "48% of men are daily carers.",
+  "Unpaid care work limits women's access to the labour market.",
+  "Women lag behind men in STEM skills.",
+  "Women have hindered representation in STEM sectors.",
+  "COVID-19 pandemic increased care responsibilities and mental health risks."
+ ],
+ "176": [
+  "Third-country nationals had higher rates of formal education and training participation than EU movers between 2018 and 2022.",
+  "Participation rates for EU movers and nationals were around 3%.",
+  "TCNs' participation rose from 5% in 2018 to 8% in 2020.",
+  "TCNs' participation fell slightly to 7% in the remaining years."
+ ],
+ "177": [
+  "supporting underrepresented people to enter the labour market",
+  "providing support for skills, training, and education",
+  "improving working conditions",
+  "attracting third-country nationals to fill labour shortages"
+ ],
+ "178": [
+  "The OECD published the Employment Outlook in 2024."
+ ],
+ "179": [
+  "Occupations with higher digital skill intensity have the lowest job strain proportion at 16%."
+ ],
+ "180": [
+  "Create a 7- to 10-year R & I programme",
+  "Leverage social sciences and humanities",
+  "Build resilience",
+  "Ensure fairness and inclusiveness",
+  "Foster social cohesion",
+  "Respond to changes in climate, technology, demography",
+  "Respond to unexpected shocks like COVID-19 pandemic and Russia's war on Ukraine"
+ ],
+ "181": [
+  "Tertiary education attainment among EU movers aged 30–34 increased from 35% to 39% from 2017 to 2022.",
+  "Luxembourg, Sweden, and Portugal: over 70% of EU movers with tertiary degrees.",
+  "Germany, Spain, France, Italy, Cyprus, and Finland: lower tertiary attainment rates for EU movers than nationals.",
+  "Cyprus: 38 percentage points gap in tertiary attainment between EU movers and nationals.",
+  "Finland: 28 percentage points gap in tertiary attainment between EU movers and nationals."
+ ],
+ "182": [
+  "Spain's October 2022 law is Royal Decree-Law 16/2022.",
+  "Grants domestic workers access to unemployment benefits.",
+  "Grants domestic workers access to sickness benefits.",
+  "Consolidates permanent employment contracts for domestic workers.",
+  "Aligns domestic workers' social security rights with other employees."
+ ],
+ "183": [
+  "EU's target for adult training participation by 2030: at least 60% of all adults every year"
+ ],
+ "184": [
+  "ERA4FutureWork facilitates dialogue between policymakers, social partners, and stakeholders.",
+  "ERA4FutureWork discusses best practices and research priorities for the future of work.",
+  "Green transition explores combining economic goals with environmental and social sustainability.",
+  "Green transition uses innovation to reduce industry's environmental footprint.",
+  "Green transition addresses rising inequalities among workers."
+ ],
+ "185": [
+  "European universities have stronger tenure protection.",
+  "European universities value tenure as a guarantee for academic freedom.",
+  "Academics in Europe traditionally have the status of civil servants.",
+  "North American universities are shifting away from tenure.",
+  "North American universities rely more on fixed-term and non-tenure-track positions.",
+  "North American universities have a contingent workforce.",
+  "Restructuring in North America is driven by a drop in international student numbers.",
+  "Restructuring in North America has led to significant staff layoffs.",
+  "Restructuring in North America can create new opportunities through reorganization."
+ ],
+ "186": [
+  "list: The green transition and working life, The digital world of work, The twin transitions and vulnerable groups, The future work in EU public administrations"
+ ],
+ "187": [
+  "EU Corporate profits increased in 2022",
+  "Labor share declined in 2022"
+ ],
+ "188": [
+  "male third-country nationals",
+  "5% part-time employment rate",
+  "2023"
+ ],
+ "189": [
+  "Average government spending on healthcare as a percentage of GDP in 2019 for Germany, France, Italy, Spain, and Ireland: 6.56%"
+ ],
+ "190": [
+  "Luxembourg's PPS change is not greater than 0.",
+  "Luxembourg's share of EU movers decreased from 41% in 2022 to 40% in 2023.",
+  "Luxembourg's PPS change is -0.9 pps."
+ ],
+ "191": [
+  "Workers aged 25–55 make up over 75% of jobs in future-oriented and high-digital-skill roles.",
+  "76% of workers aged 25–55 are in AI-exposed occupations.",
+  "Older workers aged 56 or more are in less digitally intensive green and labour shortage roles.",
+  "Workers aged 45–55 are common in green roles.",
+  "Young workers (15–29) hold about 10% of jobs in shortage occupations."
+ ],
+ "192": [
+  "February 2025",
+  "5.7% unemployment"
+ ],
+ "193": [
+  "Increase minimum number of compulsory lessons for reading, writing, and numeracy at the primary level",
+  "Increase basic education funding by EUR 200 million"
+ ],
+ "194": [
+  "Introduced in 2011",
+  "Made permanent in 2018"
+ ],
+ "195": [
+  "Unsustainable working conditions for domestic workers across Europe",
+  "57% of surveyed workers believe they cannot continue until retirement age",
+  "Low pay identified as the key issue by 68% of women"
+ ],
+ "196": [
+  "ICT employment in the EU has not achieved the 2030 target.",
+  "EU target: 20 million ICT specialists by 2030.",
+  "As of 2023, about 9.8 million ICT specialists.",
+  "Current pace: may reach around 12 million by 2030."
+ ],
+ "197": [
+  "Romania’s employment rate for people aged 15 to 24 in 2020 was 24.6%"
+ ],
+ "198": [
+  "successful allocation of grants to eligible researchers returning from career breaks",
+  "successful reintegration of researchers into the R&D environment post-career break",
+  "effective collaboration and inclusion of additional team members where relevant"
+ ],
+ "199": [
+  "The sum of the Diff(%) of labor mobility people below 35 for CH and IS is 17%."
+ ],
+ "200": [
+  "High shares of posted and self-employed workers in construction, transport, and storage.",
+  "Short-term postings in construction, transport, and storage.",
+  "Sector exemptions in construction, transport, and storage.",
+  "Variable reporting across Member States.",
+  "Gaps in labor oversight.",
+  "Reduced enforcement of wages, working conditions, and safety.",
+  "Increased risks of non-compliance with worker protections.",
+  "Impacts especially cross-border and TCN workers."
+ ],
+ "201": [
+  "total hours worked increased by 0.9%",
+  "share of part-time employment increased to 17.1% in 2023"
+ ],
+ "202": [
+  "Sweden's population increased by 316,000 people between 2019 and 2023."
+ ],
+ "203": [
+  "12% of individuals between the ages of 25 and 54 reported being overqualified for their jobs in terms of education in 2023."
+ ],
+ "204": [
+  "EU AROP rate in 2022: 16.5%",
+  "EU AROP rate in 2023: 16.2%"
+ ],
+ "205": [
+  "list: Lithuania, Malta, Croatia, Slovak Republic, Germany, Slovenia, Sweden, Finland, Portugal, Spain, Austria, Latvia, Hungary, Belgium, Czechia, Luxembourg"
+ ],
+ "206": [
+  "2018: 61",
+  "2019: 58 (decrease)",
+  "2020: 61 (increase)",
+  "2021: 58 (decrease)",
+  "2022: 59 (increase)",
+  "2023: 62 (increase)"
+ ],
+ "207": [
+  "Quantitative benchmarking uses performance data and indicators.",
+  "Quantitative benchmarking measures outcomes like transition to employment, activation, and customer satisfaction.",
+  "Qualitative benchmarking relies on self-reviews, peer reviews, and expert assessments.",
+  "Qualitative benchmarking assesses PES setup and operations."
+ ],
+ "208": [
+  "The national employment rate of France in 2020 is 73%."
+ ],
+ "209": [
+  "Germany committed to creating 90 thousand additional childcare places."
+ ],
+ "210": [
+  "Probability of employment is 7 percentage points higher for CIEs training participants."
+ ],
+ "211": [
+  "2021 EU Finance & Insurance wage per hour is 50 EUR"
+ ],
+ "212": [
+  "list: Austria (AT), Belgium (BE), Bulgaria (BG), Cyprus (CY), Czechia (CZ), Germany (DE), Denmark (DK), Estonia (EE), Greece (EL), Spain (ES), Finland (FI), France (FR), Croatia (HR), Hungary (HU), Ireland (IE), Italy (IT), Lithuania (LT), Latvia (LV), Malta (MT), Poland (PL), Portugal (PT), Romania (RO), Sweden (SE), Slovenia (SI), Slovakia (SK), Luxembourg (LU), Netherlands (NL)"
+ ],
+ "213": [
+  "The maximum percentage of workers experiencing discrimination in future-oriented, high digital intensity occupations is 11%."
+ ],
+ "214": [
+  "In 2018, the average number of EU movers in EU and EFTA countries was 12,878,000."
+ ],
+ "215": [
+  "list: The Netherlands (-8 pps), France (-5 pps), Spain (-3 pps)"
+ ],
+ "216": [
+  "The Social Convergence Framework (SCF)"
+ ],
+ "217": [
+  "The employment rate of EU mobile workers was 1.4 percentage points higher than that of nationals in 2023."
+ ],
+ "218": [
+  "Programme for Women Professors of the Federal Government and the Länder",
+  "introduced in 2008"
+ ],
+ "219": [
+  "Fiscal system used tax-benefit systems and social protection measures.",
+  "Stabilized household incomes.",
+  "Absorbed negative market income shocks.",
+  "Provided income support.",
+  "Reduced financial impact on households.",
+  "Absorbed almost half of a hypothetical 5% reduction in market income in 2023."
+ ],
+ "220": [
+  "Female employment increased between 2018 and 2023."
+ ],
+ "221": [
+  "Malta has the highest levels of digital skills among EU movers in 2023.",
+  "90% of EU movers in Malta possess basic or above basic digital skills."
+ ],
+ "222": [
+  "Part-time employment rate is not higher than 70% for EU movers according to the European Commission's 2024 report."
+ ],
+ "223": [
+  "list: Netherlands, Germany, Malta"
+ ],
+ "224": [
+  "USD 1,000 per student"
+ ],
+ "225": [
+  "The share of part-time contracts for EU movers in Denmark decreased from 2022 to 2023.",
+  "Decrease by 2 percentage points."
+ ],
+ "226": [
+  "Prioritize skills development through upskilling and reskilling programs.",
+  "Include accessible initiatives like free VET modules.",
+  "Promote humane work design.",
+  "Provide mental health support.",
+  "Involve workers in the design of new technologies.",
+  "Encourage labour mobility.",
+  "Understand demographic trends to balance skills gaps.",
+  "Collaboration between workers, businesses, and governments."
+ ],
+ "227": [
+  "Montenegro has 30% foreign-born domestic workers.",
+  "No legal definition of domestic workers in Montenegro's national legal order."
+ ],
+ "228": [
+  "Targeted research and innovation for SMEs and larger industries",
+  "Support for twin green and digital transitions",
+  "Addressing skills shortages",
+  "Emphasis on digitalization",
+  "Emphasis on system optimization",
+  "Emphasis on green public employment",
+  "Universal digital literacy",
+  "Open educational resources",
+  "New learning methods such as games and simulations",
+  "Upskilling and reskilling",
+  "Personalized training pathways",
+  "Bridging the digital divide"
+ ],
+ "229": [
+  "Share of workers registered in the information and communication sector varied across EU member states in 2022.",
+  "SE: 1.7%",
+  "IE: 0.1%",
+  "MT: 0.1%",
+  "BE, BG, CZ, DE, EE, EL, ES, FR, HR, IT, CY, LV, LT, LU, HU, PL, PT, RO, SI, SK, AT: very low registrations",
+  "Total share across all countries: 1.5%"
+ ],
+ "230": [
+  "GDP per capita in PPS in 2014: EUR 26,632",
+  "GDP per capita in PPS in 2022: EUR 35,616"
+ ],
+ "231": [
+  "Working hours for 24-hour home care workers in Austria cannot exceed 128 hours for two consecutive weeks."
+ ],
+ "232": [
+  "EU Open Data Portal information can be reused commercially."
+ ],
+ "233": [
+  "The share was 10.5% in 2023.",
+  "The share was 11.5% in 2022.",
+  "The share was 12.7% in 2021."
+ ],
+ "234": [
+  "Switzerland's national part-time contract workers proportion: 42 in 2022"
+ ],
+ "235": [
+  "First section: situation within 27 EU Member States",
+  "First section: domestic work sector",
+  "First section: legal frameworks",
+  "First section: employment arrangements",
+  "First section: access to social and labor protection",
+  "Second section: seven potential candidate countries",
+  "Second section: extent and nature of domestic work",
+  "Second section: comparison to EU Member States"
+ ],
+ "236": [
+  "list: Poland, Germany, Romania"
+ ],
+ "237": [
+  "Increases risk of poverty",
+  "Reduces housing affordability",
+  "Negatively impacts access to education",
+  "Negatively impacts labor mobility",
+  "Potentially leads to higher unemployment rates"
+ ],
+ "238": [
+  "list: wholesale and retail trade, professional activities, agriculture"
+ ],
+ "239": [
+  "list: European Employment Services, public employment services, other employment services, trade unions, employers' organizations, other relevant actors in the labour market"
+ ],
+ "240": [
+  "The share of households experiencing financial distress decreased by 1.8 percentage points between August 2023 and March 2025."
+ ],
+ "241": [
+  "Italy's gross disposable household income per capita dropped to 94.0% in 2023 compared to 2008.",
+  "Decline of 6% over that period."
+ ],
+ "242": [
+  "Green occupations in the EU with intermediate or lower digital skills show higher worker engagement."
+ ],
+ "243": [
+  "Germany's net inflow of third-country nationals in 2022 was 925,000.",
+  "925,000 is greater than 700,000."
+ ],
+ "244": [
+  "Percentage difference in 2023 employment rates between nationals and third-country nationals in IT: -4%"
+ ],
+ "245": [
+  "54%"
+ ],
+ "246": [
+  "19% decline in the number of posted workers in Austria for 2022"
+ ],
+ "247": [
+  "IT: 112, 44%",
+  "DE: 20, 8%",
+  "ES: 14, 5%",
+  "AT: 8, 3%",
+  "Other: 102, 40%"
+ ],
+ "248": [
+  "Calling for a 'Decade of Skills'",
+  "Fostering collaboration between education and labor market actors",
+  "Enhancing labor market intelligence",
+  "Exploring a 'right to training for all'",
+  "Supporting fair hiring of third-country workers",
+  "Using labor market data and AI for forecasting"
+ ],
+ "249": [
+  "Younger workers aged 15-24 engage more in education and training.",
+  "Participation rates in the energy sector for younger workers reach about 50%.",
+  "Participation rates decline to around 10% for workers aged 25-54.",
+  "Older workers receive the least training.",
+  "Older workers make fewer sectoral transitions.",
+  "Water supply, sewerage, and waste management sector has a median age of 46 years.",
+  "Mining and construction sector has a median age of 43 years."
+ ],
+ "250": [
+  "Percentage increase in prices of food and beverages in Europe for 2023: 12.6%"
+ ],
+ "251": [
+  "30% of EU movers had low educational attainment in 2023"
+ ],
+ "252": [
+  "list: Supporting the modernisation of social protection systems and essential services, Fostering education and skills development, Contributing to a fair transition towards climate neutrality, Shaping the future of work"
+ ],
+ "253": [
+  "4 million domestic workers in formal employment in the EU-27",
+  "Domestic workers represent 2.1% of all workers in the EU-27"
+ ],
+ "254": [
+  "foreign-born population"
+ ],
+ "255": [
+  "Male citizens of third countries in the EU accounted for 52% in 2020."
+ ],
+ "256": [
+  "Fewer MSCA applications than expected",
+  "Communication must be organized differently than for MSCA",
+  "Not all postdoc positions can be funded through ERDF",
+  "Projects must align with Estonia's national interests and smart specialization fields",
+  "State funds are used for fields such as SSH"
+ ],
+ "257": [
+  "The data for workers working less than 40 hours a week is not directly provided."
+ ],
+ "258": [
+  "Investment in ALMPs yields long-term fiscal benefits.",
+  "ALMP spending leads to increased tax revenue.",
+  "ALMP spending leads to increased social security contributions.",
+  "ALMPs promote longer working careers.",
+  "ALMPs promote higher employment.",
+  "Positive long-term GDP growth offsets initial costs."
+ ],
+ "259": [
+  "The live-in care setup in Italy is called 'badanti'."
+ ],
+ "260": [
+  "Stability shaped by digital and green transitions",
+  "Stability shaped by demographic change",
+  "Many workers on permanent contracts",
+  "Job stability associated with labor supply",
+  "Sector-specific demand influences stability",
+  "Proportion of new entrants influences stability"
+ ],
+ "261": [
+  "introduction of the EU Portal for road transport posting declarations",
+  "mandatory system for declarations as of 2 February 2022"
+ ],
+ "262": [
+  "2019 employment rate: 28.5",
+  "2020 employment rate: 27.2"
+ ],
+ "263": [
+  "In Bosnia and Herzegovina, 73% of domestic workers had a permanent contract in 2023.",
+  "In Serbia, 37% of domestic workers had a permanent contract in 2023."
+ ],
+ "264": [
+  "list: Europa website, EU Publications (OP portal), EUR-Lex"
+ ],
+ "265": [
+  "EU movers outperform nationals in digital skills in Malta",
+  "EU movers outperform nationals in digital skills in Finland",
+  "EU movers outperform nationals in digital skills in Czechia",
+  "EU movers outperform nationals in digital skills in Ireland",
+  "EU movers outperform nationals in digital skills in the Netherlands"
+ ],
+ "266": [
+  "list: Finland, Ireland, France, Germany"
+ ],
+ "267": [
+  "Green jobs offer wage premiums in the EU",
+  "Digital jobs offer wage premiums in the EU",
+  "Wage premiums due to productivity gains",
+  "Wage premiums due to scarcity of skilled workers"
+ ],
+ "268": [
+  "The share of Italian adults with at least basic digital skills in 2023 was 45.8%."
+ ],
+ "269": [
+  "Greece (28%) had the highest self-employment rate in Europe."
+ ],
+ "270": [
+  "Topic: Rethinking support for those furthest from the labour market"
+ ],
+ "271": [
+  "Low - 0.273",
+  "Medium - 0.262",
+  "High - 0.251"
+ ],
+ "272": [
+  "Europa website provides information about the EU in all official languages.",
+  "EU Open Data Portal provides access to datasets.",
+  "EU Open Data Portal datasets can be downloaded and reused for free.",
+  "EU Open Data Portal datasets can be used for commercial and non-commercial purposes."
+ ],
+ "273": [
+  "EU ratio of increase in poverty risk: 1.78"
+ ],
+ "274": [
+  "response to complex labour market challenges",
+  "addressing structural and labour market challenges",
+  "advancing digitalization and AI",
+  "attracting skilled labour from third countries",
+  "collaborating with youth organizations",
+  "10th anniversary of the network",
+  "guidance on work permits and job opportunities",
+  "collaboration with private employment services"
+ ],
+ "275": [
+  "More than 60% of the EU population rejects the idea that women are more interested in home and children than paid work."
+ ],
+ "276": [
+  "Romania has only 14% of 55–64 year-olds with at least basic digital skills."
+ ],
+ "277": [
+  "six important value-creation dynamics"
+ ],
+ "278": [
+  "differences in sectoral mobility by age",
+  "differences in sectoral mobility by gender",
+  "structural factors like digitization",
+  "structural factors like decarbonization",
+  "sector-specific skill requirements",
+  "geographic barriers",
+  "variations in employment stability",
+  "mining sector shows net outflows",
+  "energy sector shows net inflows",
+  "construction sector shows net inflows",
+  "training and re-skilling needs are crucial"
+ ],
+ "279": [
+  "Ireland had healthcare worker shortages despite high medical graduation rates."
+ ],
+ "280": [
+  "PES responses to structural and labour market challenges",
+  "improving service delivery for those most in need",
+  "improving performance and quality",
+  "PES governance and its ecosystems",
+  "benchmarking to support PES modernization"
+ ],
+ "281": [
+  "France",
+  "Belgium"
+ ],
+ "282": [
+  "In-work poverty rate in the EU in 2023 was 8.3%."
+ ],
+ "283": [
+  "Change in percentage: -20.75%"
+ ],
+ "284": [
+  "Difference in number of personal care workers between Germany and Spain: 28,000"
+ ],
+ "285": [
+  "The European Pillar of Social Rights (EPSR) promotes social inclusion in the EU.",
+  "The EPSR action plan promotes social inclusion in the EU."
+ ],
+ "286": [
+  "list: demographic, green, digital"
+ ],
+ "287": [
+  "reduce poverty",
+  "improve labor market outcomes",
+  "mitigate labor and skills shortages",
+  "promote upward social convergence",
+  "increase affordability of housing",
+  "increase sustainability of housing",
+  "increase inclusiveness of housing"
+ ],
+ "288": [
+  "EU employment rate for ages 20-64 in 2023: 75.3%",
+  "EU youth NEET rate (15-29) in 2023: 11.2%",
+  "EU youth unemployment rate in 2023: 14.5%"
+ ],
+ "289": [
+  "Both measured by the number of grants awarded",
+  "150 Industrial PhD grants for doctoral studies",
+  "125 SoE grants for the Seal of Excellence",
+  "Both targeted by 2029"
+ ],
+ "290": [
+  "women",
+  "middle-aged (30-54)",
+  "domestic-born",
+  "without young children",
+  "migrants overrepresented",
+  "younger part-time workers more likely underemployed"
+ ],
+ "291": [
+  "Ireland employment rate in 2020: 67.7%",
+  "Greece employment rate in 2020: 56.3%",
+  "Both countries saw a drop or stagnation in employment during 2020",
+  "Both countries saw a recovery in employment in subsequent years"
+ ],
+ "292": [
+  "Difference in participation in ECEC in 2019 is 11%"
+ ],
+ "293": [
+  "list: Public administration, education, and health; Professional, scientific, and technical activities; Industry except construction"
+ ],
+ "294": [
+  "Involves a third-party agency or digital platform",
+  "Acts as an intermediary between employee and employer"
+ ],
+ "295": [
+  "44 percent of AI-exposed workers have over 10 years of seniority."
+ ],
+ "296": [
+  "Youth unemployment remains above 20% in Italy",
+  "Youth unemployment remains above 20% in Portugal",
+  "Youth unemployment remains above 20% in Romania"
+ ],
+ "297": [
+  "Malta has a high estimated number of undeclared domestic workers"
+ ],
+ "298": [
+  "COVID-19 pandemic",
+  "associated travel restrictions",
+  "impact of Brexit",
+  "reclassification of UK nationals as third-country nationals"
+ ],
+ "299": [
+  "list: computers, electrical and optical equipment manufacturing, chemicals manufacturing, renewable energy sectors, solar PV industry"
+ ],
+ "300": [
+  "Lithuania hosted a workshop on early intervention and job transitions",
+  "Spain applied AI for skills-based job matching",
+  "Denmark led discussions on evidence-based service design and digital tools",
+  "Romania started a project on HR strategies",
+  "Greece focused on understanding skills and labor market intelligence",
+  "Portugal's annual Employer Days strengthened relationships with employers",
+  "Estonian PES learned from Austria, Lithuania, Germany, Finland, and Belgium"
+ ],
+ "1806": [
+  "2024",
+  "broadcast through the PESPod"
+ ],
+ "1807": [
+  "Rafael Martins Resende",
+  "Marieke Delanghe",
+  "EU real GDP growth 0.9% in 2024",
+  "EU real GDP growth 1.5% in 2025"
+ ],
+ "1808": [
+  "list: 25-34 years, 35-44 years, 45-54 years, 56 years old and over",
+  "Job stability positively associated with labor supply"
+ ],
+ "1809": [
+  "list: Greece, Spain, Croatia",
+  "list: Bulgaria, Hungary, Romania, Greece, Latvia, Lithuania, Spain"
+ ],
+ "1810": [
+  "Public expenditure on education in Italy declined from 10.1% in 2019 to 9.5% in 2022.",
+  "COVID-19 caused substantial learning losses in Italy.",
+  "Learning losses were particularly significant in mathematics.",
+  "Greater impact on boys.",
+  "Greater impact on students from higher-income families.",
+  "Greater impact on native students compared to those with foreign origins."
+ ],
+ "1811": [
+  "82% of Ireland's undeclared care workers provide practical help",
+  "74% of Ireland's undeclared care workers assist with medication",
+  "One physical risk: musculoskeletal problems associated with overexertion",
+  "One mental health challenge: fear and anxiety due to job insecurity and financial unsustainability"
+ ],
+ "1812": [
+  "The document does not provide a definitive ranking of the top three countries."
+ ],
+ "1813": [
+  "list: Italy, France",
+  "France has the biggest group of cross-border EU workers, 465,000"
+ ],
+ "1814": [
+  "list: 3559 – Regulatory government associate professionals, 9333 – Freight handlers, 6111 – Field crop and vegetable growers, 7421 – Electronics mechanics and servicers, 8344 – Lifting truck operators",
+  "'High' level of engagement at risk has the highest percentage at 36%"
+ ],
+ "1815": [
+  "Future-oriented occupation most impacted by AI: GNDI",
+  "Impact of AI on GNDI: 88%",
+  "73% of GNDI workers are men",
+  "78% of GNDI workers report having a male boss"
+ ],
+ "1816": [
+  "51% report high-speed work",
+  "51% report tight deadlines",
+  "59% report choosing or changing methods",
+  "70% report choosing or changing order of tasks",
+  "59% report choosing or changing speed of work"
+ ],
+ "1817": [
+  "list: general public services, defence, public order and safety, economic affairs, environmental protection, housing and city amenities, health, recreation, culture and religion, education, social protection",
+  "7.4% of women on involuntary temporary contracts",
+  "6.2% of men on involuntary temporary contracts"
+ ],
+ "1818": [
+  "Future-oriented occupations report long working weeks.",
+  "Majority of workers in future-oriented occupations are aged 25 to 55 years old."
+ ],
+ "1819": [
+  "1,028,000 EU movers employed in manufacturing in 2023",
+  "582,000 employed in human health and social work in 2023"
+ ],
+ "1820": [
+  "In 2022, 27% of EU movers were at risk of AROPE.",
+  "AROPE rate for EU movers decreased by 1.4 percentage points between 2017 and 2022.",
+  "Highest rate gaps between EU movers and nationals in Spain, Italy, Slovenia, Cyprus, Austria, and Finland.",
+  "In Ireland and Portugal, EU movers sometimes fare better than nationals."
+ ],
+ "1821": [
+  "list: new and emerging green jobs, green enhanced skills jobs, green increased demand jobs",
+  "5% of the current workforce represented by GNDI"
+ ],
+ "1822": [
+  "list: Upper Secondary, Short Post-Secondary, Bachelor's, Master's and higher",
+  "working-age population expected to shrink in Europe"
+ ]
+}

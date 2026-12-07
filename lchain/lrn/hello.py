@@ -113,6 +113,13 @@ if __name__ == "__main__":
     # rows = rng.sample(by["Text"], 2) + rng.sample(by["Chart"], 2)
     # print(rows)
 
+    qitems = (299, 40, 257)
+
+    for q in sorted(qitems):
+        q1 = cat.queries.get(str(q))['answer']
+        print(q, q1)
+
+
     
 
     

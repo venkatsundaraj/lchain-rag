@@ -1,10 +1,11 @@
-import json
+import json, sys
 from collections import Counter
 from pathlib import Path
 
+
 GEN = Path("vidore_gen")
 H = {r["query_id"]: r for r in json.loads((GEN / "b0_labels.json").read_text())}
-J = {r["query_id"]: r for r in map(json.loads, next(GEN.glob("b0_judge_*.jsonl")).read_text().splitlines())}
+J = {r["query_id"]: r for r in map(json.loads, Path(sys.argv[1]).read_text().splitlines())}
 assert all(H[q]["human"] for q in H), "finish human labels first"
 
 L = ["correct", "partial", "incorrect", "refused"]
