@@ -67,6 +67,28 @@ def generate(cat):
     (GEN / "b0_labels.json").write_text(json.dumps(sheet, indent=1, ensure_ascii=False))
     print("wrote", out, "and vidore_gen/b0_labels.json")
 
+
+def b1(cat):
+    out = GEN / f"b1_answers_{GEN_MODEL}.jsonl"
+    assert not out.exists(), "answers are frozen"
+    qids, _ = load_eval_queries(cat)
+    ranked = {r["query_id"]: r["ranked"] for r in
+              map(json.loads, (RUNS / f"{SOURCE_RUN}.jsonl").read_text().splitlines()) if r}
+    text, client, rows = page_text(cat), OpenAI(api_key=settings.OPENAI_API_KEY), []
+    for i, q in enumerate(qids, 1):
+        cids = ranked[q][:K]
+        ctx = "\n\n".join(f"[p{c}]\n{text.get(c, '')[:MAX_CHARS]}" for c in cids)
+        r = client.chat.completions.create(model=GEN_MODEL, temperature=0, messages=[
+            {"role": "user", "content": PROMPT.format(ctx=ctx, q=cat.queries[q]["query"])}])
+        rows.append({"query_id": q, "bucket": bucket(cat.queries[q]), "question": cat.queries[q]["query"],
+                     "pages": cids, "gold_in_context": [c for c in cids if c in cat.qrels.get(q, {})],
+                     "answer": r.choices[0].message.content,
+                     "config": {"model": GEN_MODEL, "k": K, "max_chars": MAX_CHARS, "source": SOURCE_RUN}})
+        if i % 50 == 0: print(f"  {i}/{len(qids)}")
+    out.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows))
+    print("wrote", out, len(rows))
+
+    
 if __name__ == "__main__":
     cat = Catalog.load()
-    {"sample": sample, "generate": generate}[sys.argv[1]](cat)
+    {"sample": sample, "generate": generate, "b1":b1}[sys.argv[1]](cat)

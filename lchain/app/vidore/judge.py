@@ -2,15 +2,17 @@ from pathlib import Path
 import json
 from app.config import settings
 import anthropic
+import sys
 
 JUDGE_MODEL = "claude-sonnet-5-5"
 GEN = Path('vidore_gen')
+ANSWERS, TAG = Path(sys.argv[1]), sys.argv[2]  
 # facts generated from the reference answer
 FACTS = json.loads((GEN / "facts_gpt-4o_v2.json").read_text())
 # facts graded against generated answer
-ROWS = json.loads((GEN / "b0_labels.json").read_text())
+ROWS = [json.loads(l) for l in ANSWERS.read_text().splitlines() if l.strip()]
 
-OUT = GEN / f"b0_judge_{JUDGE_MODEL}_v2facts.jsonl"
+OUT = GEN / f"{ANSWERS.stem}__judge_{JUDGE_MODEL}_{TAG}.jsonl"
 
 
 TOOL = {"name": "grade", "description": "Record the grade.", "input_schema": {
