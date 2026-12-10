@@ -75,3 +75,12 @@
 - Why BM25 collapses here and worked in P1.
 - Whether reranking helps text / hurts visual, replicated or not.
 - The cost of the visual retriever (GPU minutes, storage per page) against its nDCG gain.
+
+B0 Calibrate the judge against your labels passed on the hand-written facts; re-check with v2 now
+Facts Draft and freeze an answer key for all 318 v2 drafted; finish patches, then freeze
+B1 Baseline: text pages → gpt-4o-mini → judge ×3 next
+B2 Chart and table pages sent as images to a vision model; the only change after B1
+B3 Retrieval swap: text+BM25 run vs three-way run feeding the same generator after B2
+B4 Project 2's claim-level verification adapted to pages, plus a small hand-built set of contradicted claims after B3
+B5 Verification with page images as evidence for chart claims after B4
+Write-up Milestone B doc, in the same format as Milestone A last
