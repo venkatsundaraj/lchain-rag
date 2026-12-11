@@ -84,3 +84,33 @@ B3 Retrieval swap: text+BM25 run vs three-way run feeding the same generator aft
 B4 Project 2's claim-level verification adapted to pages, plus a small hand-built set of contradicted claims after B3
 B5 Verification with page images as evidence for chart claims after B4
 Write-up Milestone B doc, in the same format as Milestone A last
+
+vidore_gen/b1_answers_gpt-4o-mini**judge_claude-sonnet-5-5_r1.jsonl vidore_gen/b1_answers_gpt-4o-mini**judge_claude-sonnet-5-5_r2.jsonl vidore_gen/b1_answers_gpt-4o-mini\_\_judge_claude-sonnet-5-5_r3.jsonl  
+labels that changed across runs: 4/318
+no_verdict in any run: 0
+
+bucket n correct partial incorrect abstained refused
+chart 104 26.0% 29.8% 17.3% 1.0% 26.0%
+table 60 36.7% 8.3% 21.7% 0.0% 33.3%
+text 136 37.5% 23.5% 11.0% 0.0% 27.9%
+other 18 16.7% 50.0% 11.1% 0.0% 22.2%
+ALL 318 32.4% 24.2% 15.1% 0.3% 28.0%
+
+failures (incorrect or refused), by cause:
+retrieval miss (no gold page in top 5): 42
+reading miss (gold page present): 96
+
+python -m app.vidore.score vidore_gen/b1b_answers_gpt-4o-mini.jsonl vidore_gen/b1b_answers_gpt-4o-mini**judge_claude-sonnet-5-5_r1.jsonl vidore_gen/b1b_answers_gpt-4o-mini**judge_claude-sonnet-5-5_r2.jsonl vidore_gen/b1b_answers_gpt-4o-mini\_\_judge_claude-sonnet-5-5_r3.jsonl
+labels that changed across runs: 9/318
+no_verdict in any run: 0
+
+bucket n correct partial incorrect abstained refused
+chart 104 27.9% 34.6% 10.6% 26.9% 0.0%
+table 60 35.0% 16.7% 20.0% 28.3% 0.0%
+text 136 41.2% 29.4% 11.0% 17.6% 0.0%
+other 18 16.7% 50.0% 5.6% 27.8% 0.0%
+ALL 318 34.3% 29.9% 12.3% 23.3% 0.0%
+
+failures (incorrect or refused), by cause:
+retrieval miss (no gold page in top 5): 36
+reading miss (gold page present): 77

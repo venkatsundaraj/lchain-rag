@@ -2,6 +2,7 @@ from pathlib import Path
 import json
 from app.config import settings
 import anthropic
+from collections import Counter
 import sys
 
 JUDGE_MODEL = "claude-sonnet-5-5"
@@ -54,31 +55,33 @@ for r in ROWS:
         out.append({"query_id": q, "judge_label": "refused"}); continue
     facts = FACTS[q]
     
-    msg = client.messages.create(
-        model=JUDGE_MODEL, max_tokens=1024,
-        tools=[TOOL], tool_choice={"type": "auto"},
-        messages=[{"role": "user", "content": PROMPT.format(
-            q=r["question"], a=r["answer"],
-            facts="\n".join(f"{i}. {f}" for i, f in enumerate(facts, 1)))
-            + "\n\nRecord your grade by calling the grade tool. Do not answer in text."}])
-
-    uses = [b for b in msg.content if b.type == "tool_use"]
-    if not uses:
-        text = " ".join(b.text for b in msg.content if b.type == "text")
-        out.append({"query_id": q, "judge_label": "no_verdict", "text": text,
+    content = PROMPT.format(q=r["question"], a=r["answer"],
+                           facts="\n".join(f"{i}. {f}" for i, f in enumerate(facts, 1))) \
+              + f"\n\nThere are exactly {len(facts)} facts. Grade each one, n = 1 to {len(facts)}." \
+              + "\nRecord your grade by calling the grade tool. Do not answer in text."
+    g, why = None, ""
+    for attempt in range(3):
+        msg = client.messages.create(model=JUDGE_MODEL, max_tokens=1024, tools=[TOOL],
+                                     tool_choice={"type": "auto"},
+                                     messages=[{"role": "user", "content": content}])
+        uses = [b for b in msg.content if b.type == "tool_use"]
+        if not uses:
+            why = "no_verdict"; continue
+        if len(uses[0].input["facts"]) != len(facts):
+            why = f"bad_shape ({len(uses[0].input['facts'])} graded, {len(facts)} expected)"; continue
+        g = uses[0].input; break
+    if g is None:
+        out.append({"query_id": q, "judge_label": why.split()[0], "why": why,
                     "stop_reason": msg.stop_reason})
-        print(f"  !! {q}: no tool call ({msg.stop_reason})")
-        continue
-    g = uses[0].input
-    assert len(facts) == len(g['facts']), (q, "this has been graded for something different")
-    present = sum(i['present'] for i in g['facts'])
-    out.append({"query_id":q, "judge_present": present, "judge_contradiction": g["contradiction"],
+        print(f"  !! {q}: {why} after 3 tries"); continue
+    present = sum(f["present"] for f in g["facts"])
+    out.append({"query_id": q, "judge_present": present, "judge_contradiction": g["contradiction"],
                 "judge_label": derive(present, len(facts), g["contradiction"]),
-                "raw": g, "stop_reason": msg.stop_reason})
+                "raw": g, "stop_reason": msg.stop_reason, "attempts": attempt + 1})
 
 OUT.write_text("\n".join(json.dumps(o, ensure_ascii=False) for o in out))
 print("wrote", OUT, len(out), "rows")
-print("no_verdict:", sum(o["judge_label"] == "no_verdict" for o in out), "of", len(out))
+print("failed:", Counter(o["judge_label"] for o in out if o["judge_label"] in ("no_verdict", "bad_shape")))
 
 
     
