@@ -126,10 +126,10 @@
    "364"
   ],
   "sentence": "The inflow of EU movers increased from 859,000 in 2021 to 976,000 in 2022, marking a 14% increase [p445].",
-  "claim": "The inflow of EU movers increased from 859,000 in 2021 to 976,000 in 2022, marking a 14% increase.",
+  "claim": "The inflow of EU movers increased from 859 000 in 2021 to 976 000 in 2022, marking a 14% increase.",
   "label": "supported",
   "page": "445",
-  "quote": "in the number of EU movers, with numbers increasing from 859 000 in 2021 to 976 000 in 2022 (14 % increase)",
+  "quote": "numbers increasing from 859 000 in 2021 to 976 000 in 2022 (14 % increase)",
   "evidence_in": "text"
  },
  {
@@ -145,10 +145,10 @@
    "364"
   ],
   "sentence": "In contrast, the inflow of TCNs saw a dramatic rise from 1,425,000 in 2021 to 3,324,000 in 2022, which represents a 133% increase [p446].",
-  "claim": "In contrast, the inflow of TCNs saw a dramatic rise from 1,425,000 in 2021 to 3,324,000 in 2022, which represents a 133% increase.",
+  "claim": "In contrast, the inflow of TCNs saw a dramatic rise from 1 425 000 in 2021 to 3 324 000 in 2022, which represents a 133% increase.",
   "label": "supported",
   "page": "446",
-  "quote": "The largest inflow was, however, experienced in 2022, following the Russian aggression against Ukraine, the number of TCNs arriving in the EU reached 3 324 000 (133 % increase)63 (see Box 2).",
+  "quote": "increased again to 1 425 000 in 2021 for TCNs arriving in EU/EFTA countries. The largest inflow was, however, experienced in 2022, following the Russian aggression against Ukraine, the number of TCNs arriving in the EU reached 3 324 000 (133 % increase)",
   "evidence_in": "text"
  },
  {
@@ -202,10 +202,10 @@
    "364"
   ],
   "sentence": "Conversely, TCNs experienced a substantial increase in net mobility, rising from 556,000 in 2021 to 2,456,000 in 2022, largely due to the influx of people following the Russian aggression against Ukraine [p449].",
-  "claim": "Conversely, TCNs experienced a substantial increase in net mobility, rising from 556,000 in 2021 to 2,456,000 in 2022, largely due to the influx of people following the Russian aggression against Ukraine.",
+  "claim": "Conversely, TCNs experienced a substantial increase in net mobility, rising from 556 000 in 2021 to 2 456 000 in 2022, largely due to the influx of people following the Russian aggression against Ukraine.",
   "label": "supported",
   "page": "449",
-  "quote": "2 456 000 in 2022. This represents a 1.9 million increase compared to 2021, when net mobility was at 556 000, and largely reflects the influx of people following the Russian aggression against Ukraine.",
+  "quote": "net mobility increasing from 661 000 in 2017 to 2 456 000 in 2022. This represents a 1.9 million increase compared to 2021, when net mobility was at 556 000, and largely reflects the influx of people following the Russian aggression against Ukraine.",
   "evidence_in": "text"
  },
  {
@@ -411,10 +411,10 @@
    "45"
   ],
   "sentence": "The pages indicate that the green transition is expected to yield a net increase of 2 million jobs in Europe by 2030, not 2.5 million [p954].",
-  "claim": "The green transition is expected to generate a net increase of 2 million jobs in Europe by 2030, rather than 2.5 million.",
+  "claim": "The green transition is expected to generate a net increase of 2 million jobs in Europe by 2030.",
   "label": "supported",
   "page": "954",
-  "quote": "as the European Green Deal and its related Green Deal industrial plan,",
+  "quote": "Green investment is expected to yield a net increase of 2 million jobs in Europe by 2030",
   "evidence_in": "text"
  },
  {
@@ -544,7 +544,7 @@
    "99"
   ],
   "sentence": "The pages indicate that Italy has a youth unemployment rate of 16.1%, Portugal's rate is not specified, and Romania has a NEET rate of 19.3%, which is not the same as unemployment.",
-  "claim": "The youth unemployment rate in Italy is 16.1%, while the pages do not specify Portugal's rate; Romania's NEET rate is 19.3%, which is distinct from its youth unemployment rate.",
+  "claim": "Italy's NEET rate was 16.1% and Romania's NEET rate was 19.3% in 2023.",
   "label": "skip",
   "page": null,
   "quote": null,
@@ -601,7 +601,7 @@
    "99"
   ],
   "sentence": "Italy: 16.1% (below 20%)",
-  "claim": "Italy's NEET rate was 16.1% in 2023, below 20%.",
+  "claim": "Italy's NEET rate was 16.1% in 2023.",
   "label": "supported",
   "page": "656",
   "quote": "States, with Romania (19.3%), Italy (16.1%), Greece (15.9%) and Cyprus (13.9%)",
@@ -1060,7 +1060,7 @@
   "claim": "The probability of employment for CIEs training participants is 7 percentage points higher compared to similar non-participants one year after starting a training programme, reaching 9 percentage points two years after entering the training.",
   "label": "supported",
   "page": "142",
-  "quote": "One year after starting a training programme, CIEs show that the probability of employment",
+  "quote": "One year after starting a training programme, CIEs show that the probability of employment is 7 pp higher for training participants compared to similar non-participants, reaching 9 pp two years after entering the training",
   "evidence_in": "text"
  },
  {
@@ -1573,7 +1573,7 @@
   "claim": "The majority of underemployed people in the EU are women, middle-aged individuals (aged 30–54), domestic-born individuals, and those without young children.",
   "label": "supported",
   "page": "846",
-  "quote": "line with the fact that these groups account for most of part-time work in the EU as well.",
+  "quote": "Most underemployed are women, middle -aged, domestic-born and without young childre n, in line with the fact that these groups account for most of part-time work in the EU as well. Women account for about two thirds of the underemployed, people aged 30-54 for almost 60%, domestic born and people without young children for more than four i n five",
   "evidence_in": "text"
  },
  {
@@ -1592,7 +1592,7 @@
   "claim": "Women account for about two-thirds of the underemployed people in the EU, while people aged 30–54 represent almost 60% of this group.",
   "label": "supported",
   "page": "846",
-  "quote": "line with the fact that these groups account for most of part-time work in the EU as well.",
+  "quote": "Women account for about two thirds of the underemployed, people aged 30-54 for almost 60%",
   "evidence_in": "text"
  },
  {
@@ -1667,8 +1667,8 @@
   "sentence": "Youth unemployment rates in the EU averaged 14.5% in 2023, with significant variations among Member States.",
   "claim": "Youth unemployment rates in the EU averaged 14.5% in 2023, with significant variations among Member States",
   "label": "supported",
-  "page": "74",
-  "quote": "Click here to download chart. The youth unemployment rate remained stable in the EU",
+  "page": "656",
+  "quote": "the youth unemployment rate (15 -24) had steadily decreased, reaching 14.5% in 2023",
   "evidence_in": "text"
  },
  {
@@ -1725,7 +1725,7 @@
   "claim": "Strong wage growth in the EU in 2023, which reached a record high of 6.1%, was primarily driven by the delayed effects of high inflation and tight labor markets.",
   "label": "supported",
   "page": "785",
-  "quote": "Nominal wage growth in the EU has been robust over the last 2 years but has started to moderate.",
+  "quote": "The growth in nominal compensation per employee ( 63) reached a record high of 6.1 % in 2023, after 4.9 % in 2022 (Graph 2.1), due to the delayed effect of high and persistent inflation ( 64), as well as historically high labour market tightness",
   "evidence_in": "text"
  },
  {
@@ -2197,8 +2197,8 @@
    "954"
   ],
   "sentence": "What is missing from the pages is a detailed comparison of the specific initiatives and challenges faced by PES in both roles, particularly quantitative data or case studies illustrating the effectiveness of these initiatives in practice.",
-  "claim": "There is no mention of a detailed comparison of the specific initiatives and challenges faced by Public Employment Services in both roles, nor quantitative data or case studies illustrating the effectiveness of these initiatives in practice.",
-  "label": "no_evidence",
+  "claim": null,
+  "label": "skip",
   "page": null,
   "quote": null,
   "evidence_in": null

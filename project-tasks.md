@@ -84,3 +84,21 @@ B3 Retrieval swap: text+BM25 run vs three-way run feeding the same generator aft
 B4 Project 2's claim-level verification adapted to pages, plus a small hand-built set of contradicted claims after B3
 B5 Verification with page images as evidence for chart claims after B4
 Write-up Milestone B doc, in the same format as Milestone A last
+
+About 6 runs, plus the write-up. Each run changes one thing:
+
+# Run Model Size What it measures
+
+1 Extraction Haiku ~55 labelled answers coverage: share of your claims the extractor finds
+2 Evidence retrieval none (BM25 over the 5 pages) ~100 claims with a page hit@k: whether the right page and passage come back
+3 Judge, oracle evidence Sonnet ×3 runs ~140 claims false-supported with perfect evidence (8 natural + 29 synthetic contradicted)
+4 Judge, retrieved evidence Sonnet ×3 runs same claims false-supported end to end; the gap from run 3 is the cost of retrieval
+5 End to end Haiku + Sonnet all 318 B1b answers does it flag the 37 answers judged false?
+6 B5: image evidence Sonnet with page image image_only and chart claims do images rescue the no_evidence claims?
+
+1 Extraction Haiku ~55 labelled answers coverage: share of your claims the extractor finds
+2 Evidence retrieval none (BM25 over the 5 pages) ~100 claims with a page hit@k: whether the right page and passage come back
+3 Judge, oracle evidence Sonnet ×3 runs ~140 claims false-supported with perfect evidence (8 natural + 29 synthetic contradicted)
+4 Judge, retrieved evidence Sonnet ×3 runs same claims false-supported end to end; the gap from run 3 is the cost of retrieval
+5 End to end Haiku + Sonnet all 318 B1b answers does it flag the 37 answers judged false?
+6 B5: image evidence Sonnet with page image image_only and chart claims do images rescue the no_evidence claims
