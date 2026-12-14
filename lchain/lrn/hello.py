@@ -69,7 +69,7 @@ if __name__ == "__main__":
     # print(len(PdfReader(Path("~/Downloads/hello.pdf").expanduser()).pages))
 
 
-    # cat = Catalog.load()
+    cat = Catalog.load()
     # print(cat.corpus_id_of("posting_of_workers-KE0224850ENN.pdf", 3))              # expect a corpus_id string like "812"
     # print(cat.corpus_id_of("employment_and_social_developments_in_europe_2024-KEBD24002ENN.pdf", 75))  # expect the id for bench p70 → "126"
     # qid = "6"; print(cat.qrels[qid])                                                # gold ids for a query you scored 1.0 before
@@ -113,15 +113,29 @@ if __name__ == "__main__":
     # rows = rng.sample(by["Text"], 2) + rng.sample(by["Chart"], 2)
     # print(rows)
 
-    from collections import Counter
+    # from collections import Counter
 
-    qitems = (299, 40, 257, 40)
+    # qitems = (299, 40, 257, 40)
 
     # print(Counter(qitems), Counter(qitems).most_common(1)[0])
   
     # for q in sorted(qitems):
     #     q1 = cat.queries.get(str(q))['answer']
     #     print(q, q1)
+
+    from app.vidore.retriever import load_eval_queries, PDF_DIR
+
+    def page_text(cat, page_no):
+        out = {}
+        for pdf in sorted(PDF_DIR.glob("*.pdf")):
+            for i, p in enumerate(PdfReader(pdf).pages):
+                if i not in page_no: continue
+                cid = cat.corpus_id_of(pdf.name, i)
+                if cid: out[cid] = p.extract_text() or ""
+        print(out)
+        return out
+
+    page_text(cat, {959, 975, 674, 958, 675})
 
 
     

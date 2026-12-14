@@ -86,10 +86,11 @@ def generate(cat):
     print("wrote", out, "and vidore_gen/b0_labels.json")
 
 
-def generate_all(cat, name, prompt, images=False):
+def generate_all(cat, name, prompt, images=False, only=None):
     out = GEN / f"{name}_answers_{GEN_MODEL}.jsonl"
     done = {json.loads(l)["query_id"] for l in out.read_text().splitlines() if l.strip()} if out.exists() else set()
     qids, _ = load_eval_queries(cat)
+    if only: qids = [q for q in qids if q in only]
     assert len(done) < len(qids), "answers complete and frozen"
     print(f"{len(done)} already done, {len(qids) - len(done)} to go")
     ranked = {r["query_id"]: r["ranked"] for r in
@@ -124,8 +125,10 @@ def b1(cat):  generate_all(cat, "b1", PROMPT)
 def b1b(cat): generate_all(cat, "b1b", PROMPT_B1B)
 def b2(cat): generate_all(cat, "b2", PROMPT_B1B, images=True)
     
-
+def b2diag(cat):
+    only = set(json.loads((GEN / "b2diag_qids.json").read_text()))
+    generate_all(cat, "b2diag", PROMPT_B1B, images=True, only=only)
     
 if __name__ == "__main__":
     cat = Catalog.load()
-    {"sample": sample, "generate": generate, "b1":b1, "b1b":b1b, "b2":b2}[sys.argv[1]](cat)
+    {"sample": sample, "generate": generate, "b1":b1, "b1b":b1b, "b2":b2, "b2diag":b2diag}[sys.argv[1]](cat)

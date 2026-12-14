@@ -1,0 +1,1997 @@
+[
+ {
+  "claim_id": "10_0",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "Voucher schemes and tax-related incentives have shown varying degrees of effectiveness in decreasing informal domestic labor across European nations.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_1",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "Voucher Schemes:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_2",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "In some Member States, the impact of voucher systems on reducing undeclared work is generally low.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_3",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "For instance, in Austria, vouchers are scarcely used, and in Belgium, a 2018 study estimated that less than 10% of domestic work paid via vouchers was previously undeclared work.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_4",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "However, the tax reduction and administrative simplicity of the voucher system may have made undeclared work less attractive, leading to an increase in formal employment [p286].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_5",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "In Sweden, evaluations of the voucher system (RUT) suggest a probable link between low levels of undeclared work and the use of vouchers, although this relationship requires further substantiation [p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_6",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "Tax-Related Incentives:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_7",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "The effectiveness of tax incentives in reducing undeclared work varies significantly.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_8",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "In Germany, tax incentives have had little effect, while in Spain, their introduction in 2011 led to an increase in the number of declared domestic workers, although this increase plateaued after two years.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_9",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "A core criticism is that these incentives tend to benefit wealthier households disproportionately, as the amount of tax relief is linked to taxable household income [p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_10",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "In general, tax incentives can encourage formalization of employment but may not sufficiently improve working conditions or career development opportunities for domestic workers [p194].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_11",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "Missing Information:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "10_12",
+  "query_id": "10",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "286",
+   "285",
+   "287",
+   "311",
+   "194"
+  ],
+  "sentence": "The pages do not provide a comprehensive comparison of the overall effectiveness of voucher schemes versus tax-related incentives across all European nations, nor do they include specific quantitative data or case studies for each country to illustrate the differences in outcomes.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_0",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "The countries in the EU where more than 15% of domestic care work is reported to be undocumented, based on available studies, are:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_1",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "France (more than 10%)",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_2",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "Poland (more than 15%)",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_3",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "Spain (more than 15%)",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_4",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "Italy (35%) [p165].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "102_5",
+  "query_id": "102",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "165",
+   "281",
+   "193",
+   "164",
+   "242"
+  ],
+  "sentence": "Missing information: The specific percentage for France is not provided, and the exact percentages for Poland and Spain are not detailed beyond \"more than 15%.\"",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "11_0",
+  "query_id": "11",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "932",
+   "14",
+   "8",
+   "24",
+   "955"
+  ],
+  "sentence": "The pages indicate that regions with high shares of employment in polluting sectors are at greater risk of economic disruption and potential decline, and that vulnerability can appear at various income levels.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "11_1",
+  "query_id": "11",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "932",
+   "14",
+   "8",
+   "24",
+   "955"
+  ],
+  "sentence": "Some more prosperous regions may have escaped long-term stagnation by relying on polluting sectors, suggesting that wealthier regions reliant on these sectors may indeed face greater risks.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "11_2",
+  "query_id": "11",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "932",
+   "14",
+   "8",
+   "24",
+   "955"
+  ],
+  "sentence": "However, the specific comparison of wealthier regions to poorer regions with comparable industrial profiles is not explicitly detailed in the provided text.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "11_3",
+  "query_id": "11",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "932",
+   "14",
+   "8",
+   "24",
+   "955"
+  ],
+  "sentence": "Thus, the answer is partially addressed, but the specific comparison between wealthier and poorer regions with similar industrial profiles is missing.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_0",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "The social indicators that showed evidence of beta convergence in the EU between 2007 and 2023 according to the regression analysis are:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_1",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Employment rate, % of population aged 20-64",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_2",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Unemployment rate, % of labour force aged 15-74",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_3",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Youth unemployment rate, % of labour force aged 15-24",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_4",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "NEET rate, % of population aged 15-29",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_5",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "AROPE rate, % of population",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_6",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "AROPE rate of children, % of population aged 0-17",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_7",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Housing cost overburden, % of population",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_8",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Adult participation in learning (in the last 4 weeks), % of population aged 25-64",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_9",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Healthy life years at age 65: women, years",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_10",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "These indicators are noted to have statistically significant negative regression coefficients, indicating that countries or regions that started with worse outcomes improved faster than those that started in better positions [p100].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "115_11",
+  "query_id": "115",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "88",
+   "100",
+   "119",
+   "106",
+   "104"
+  ],
+  "sentence": "Missing information includes specific values or detailed trends for each indicator over the specified period.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_0",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Voucher systems and tax incentives are both instruments used to combat undeclared domestic work in EU Member States, but their effectiveness and impacts vary significantly.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_1",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Voucher Systems:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_2",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Voucher systems are designed to create a traceable method for paying domestic workers, which can help formalize employment relationships.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_3",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "However, their impact on reducing undeclared work is generally low.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_4",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "For instance, in Austria, vouchers are scarcely used, and in Belgium, a study indicated that less than 10% of domestic work paid via vouchers was previously undeclared work.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_5",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "In Sweden, evaluations suggest a more positive impact, linking low levels of undeclared work to the voucher system, although this relationship requires further substantiation [p286].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_6",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "The effectiveness of voucher systems can be limited by their structure, such as maximum payment thresholds, which may deter both employers and workers from using them [p285].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_7",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Tax incentives, which often come in the form of tax breaks linked to voucher systems or administrative simplifications, show varied effectiveness across Member States.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_8",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "For example, in Spain, the introduction of tax incentives in 2011 led to an increase in declared domestic workers, although this increase has plateaued since then.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_9",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "In contrast, in Germany, tax incentives have had little effect on reducing undeclared work [p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_10",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "A significant concern with tax incentives is their regressive nature; wealthier households benefit more from tax relief, while lower-income households may not gain as much, if at all.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_11",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "For instance, in Sweden, the highest income decile received 40% of the total tax deductions, highlighting an inequitable distribution of benefits [p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_12",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Coverage and Equity Impacts:",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_13",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Voucher systems specifically target undeclared domestic work and can facilitate access to social protection for workers, but their limited uptake and structural constraints may hinder their overall effectiveness [p286].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_14",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Tax incentives, while potentially increasing formalization, often disproportionately benefit higher-income households, raising concerns about equity and access for lower-income groups who may be more reliant on undeclared work [p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_15",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "In summary, while both voucher systems and tax incentives aim to reduce undeclared domestic work, voucher systems may be more directly targeted but face challenges in uptake and effectiveness.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_16",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Tax incentives can encourage formalization but often do so inequitably, favoring wealthier households.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "116_17",
+  "query_id": "116",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "285",
+   "286",
+   "194",
+   "287",
+   "311"
+  ],
+  "sentence": "Further data and assessments are needed to fully understand their impacts and improve their design for better outcomes [p286][p287].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "146_0",
+  "query_id": "146",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "25",
+   "903",
+   "653",
+   "14",
+   "828"
+  ],
+  "sentence": "Recent training participation is the lowest in the mining and construction sectors, as noted on [p25].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "146_1",
+  "query_id": "146",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "25",
+   "903",
+   "653",
+   "14",
+   "828"
+  ],
+  "sentence": "The reasons for this low participation include a lack of training opportunities and the specific nature of the work in these sectors, which may not prioritize ongoing education and skills development.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "146_2",
+  "query_id": "146",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "25",
+   "903",
+   "653",
+   "14",
+   "828"
+  ],
+  "sentence": "Additionally, older workers tend to receive the least training across these sectors, which could further contribute to the overall low participation rates.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "146_3",
+  "query_id": "146",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "25",
+   "903",
+   "653",
+   "14",
+   "828"
+  ],
+  "sentence": "What is missing from the pages is a detailed breakdown of specific reasons for non-participation in training within these sectors, such as cost, availability, or lack of support, which could provide a more comprehensive understanding of the barriers faced by workers.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_0",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "The pages provide insights into gender disparities in technical and digital occupations, highlighting that these fields are largely male-dominated, with women underrepresented.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_1",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "For instance, only 14% of occupations facing shortages are gender-balanced, and women make up just 28% of green-task jobs [p876].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_2",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "Additionally, it is noted that occupations with higher digital skills intensity are more male-dominated, while women are more prevalent in roles with lower digital skills intensity [p876].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_3",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "The report also indicates that workers in jobs requiring high digital skills usually already possess the necessary skill set for the digital transition, but there is a need for regular skill updates due to rapid technological advances [p904].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_4",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "Furthermore, training opportunities are less accessible in critical labour shortage occupations, which tend to employ a higher share of women [p905].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_5",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "What is missing from the pages is a detailed analysis of how these gender disparities and unequal access to training specifically impact the long-term adaptability of the labor market.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "16_6",
+  "query_id": "16",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "876",
+   "904",
+   "903",
+   "877",
+   "905"
+  ],
+  "sentence": "There is no explicit discussion on the consequences of these disparities for labor market resilience or adaptability in the face of ongoing technological changes.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_0",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "COVID-19 affected the total public expenditure on education by causing a shift away from education spending.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_1",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "In 2022, spending on education was 9.5% of total public expenditure, which was 0.6 percentage points below pre-COVID-19 levels in 2019.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_2",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "However, there was a slight increase in expenditure by 0.1 percentage points compared to 2021, indicating some signs of recovery [p130].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_3",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "In Italy, the COVID-19 pandemic led to significant learning losses, particularly in reading compared to mathematics.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_4",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "The study found that learning losses were greater among boys than girls, and the impact varied across different socioeconomic backgrounds.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_5",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "The learning losses observed in 2021 remained largely stable in 2022 and 2023, suggesting a lack of recovery in educational achievement [p132][p153].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1810_6",
+  "query_id": "1810",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "132",
+   "130",
+   "131",
+   "77",
+   "153"
+  ],
+  "sentence": "Missing information includes specific figures on the extent of learning losses in Italy and a detailed breakdown of how public expenditure changes directly correlated with these learning outcomes.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1814_0",
+  "query_id": "1814",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "900",
+   "883",
+   "893",
+   "899",
+   "898"
+  ],
+  "sentence": "The pages do not provide specific examples of occupations in the GDDI (Green occupations with increased demand and intermediate to low digital skills intensity) category.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1814_1",
+  "query_id": "1814",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "900",
+   "883",
+   "893",
+   "899",
+   "898"
+  ],
+  "sentence": "However, they mention that high levels of engagement are reported at 47% for new, enhanced, and emerging green jobs with intermediate/lower digital skills intensity, which is part of the GDDI group.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "1814_2",
+  "query_id": "1814",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "900",
+   "883",
+   "893",
+   "899",
+   "898"
+  ],
+  "sentence": "What is missing: Specific examples of occupations within the GDDI category.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "190_0",
+  "query_id": "190",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "463",
+   "564",
+   "454",
+   "461",
+   "350"
+  ],
+  "sentence": "Yes, Luxembourg's PPS change is greater than 0, as it is reported at -0.9 pps in the context of the share of EU movers as a percentage of the total working-age population in 2023 [p463].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "190_1",
+  "query_id": "190",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "463",
+   "564",
+   "454",
+   "461",
+   "350"
+  ],
+  "sentence": "However, it indicates a decrease rather than an increase.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "190_2",
+  "query_id": "190",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "463",
+   "564",
+   "454",
+   "461",
+   "350"
+  ],
+  "sentence": "What is missing is the specific value of the PPS change for Luxembourg in the context of the total working-age population of EU movers.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "199_0",
+  "query_id": "199",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "387",
+   "377",
+   "415",
+   "386",
+   "368"
+  ],
+  "sentence": "The Diff(%) for labor mobility people below 35 for CH (Switzerland) is 1% [p387] and for IS (Iceland) is 6% [p387].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "199_1",
+  "query_id": "199",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "387",
+   "377",
+   "415",
+   "386",
+   "368"
+  ],
+  "sentence": "The sum of these differences is 1% + 6% = 7%.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "208_0",
+  "query_id": "208",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "557",
+   "73",
+   "724",
+   "594",
+   "592"
+  ],
+  "sentence": "The national employment rate of France in 2020 was 65.3% [p724].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "21_0",
+  "query_id": "21",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "585",
+   "518",
+   "98",
+   "653",
+   "62"
+  ],
+  "sentence": "Participation in adult learning varies significantly between tertiary-educated adults and those with lower education levels in the EU.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "21_1",
+  "query_id": "21",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "585",
+   "518",
+   "98",
+   "653",
+   "62"
+  ],
+  "sentence": "In 2022, the participation rate for high-qualified individuals (those with tertiary education) was 58.9%, while for low-qualified individuals (those with at most lower secondary education), it was only 18.4%.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "21_2",
+  "query_id": "21",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "585",
+   "518",
+   "98",
+   "653",
+   "62"
+  ],
+  "sentence": "This indicates that high-qualified adults are more than three times as likely to participate in adult learning compared to their low-qualified counterparts, further widening the skills gap following initial education [p653].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "21_3",
+  "query_id": "21",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "585",
+   "518",
+   "98",
+   "653",
+   "62"
+  ],
+  "sentence": "What is missing: Specific participation rates for adults with lower education levels over time or comparisons with other educational attainment levels beyond just high-qualified and low-qualified.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "217_0",
+  "query_id": "217",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "372",
+   "72",
+   "504",
+   "474",
+   "475"
+  ],
+  "sentence": "The employment rate of EU mobile workers in 2023 is 78%, while that of nationals is 76%.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "217_1",
+  "query_id": "217",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "372",
+   "72",
+   "504",
+   "474",
+   "475"
+  ],
+  "sentence": "Therefore, the employment rate of EU mobile workers is 2 percentage points higher than that of nationals in 2023 [p474].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "231_0",
+  "query_id": "231",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "254",
+   "276",
+   "277",
+   "247",
+   "255"
+  ],
+  "sentence": "Yes, in Austria, working hours for domestic care workers, including on-call time, cannot exceed 128 hours for two consecutive weeks [p254].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "233_0",
+  "query_id": "233",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "646",
+   "519",
+   "559",
+   "566",
+   "572"
+  ],
+  "sentence": "Yes, the share of early leavers from education and training aged 18-24 in Italy is greater than 12%.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "233_1",
+  "query_id": "233",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "646",
+   "519",
+   "559",
+   "566",
+   "572"
+  ],
+  "sentence": "It is reported to be 16.1% in 2023, which is one of the highest rates in the EU [p559].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "240_0",
+  "query_id": "240",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "793",
+   "82",
+   "845",
+   "60",
+   "80"
+  ],
+  "sentence": "The share of households experiencing financial distress was reported at 13.7% in August 2024 and declined to 11.5% in March 2025.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "240_1",
+  "query_id": "240",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "793",
+   "82",
+   "845",
+   "60",
+   "80"
+  ],
+  "sentence": "This indicates a change of -2.2 percentage points between these two dates [p793][p845].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "240_2",
+  "query_id": "240",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "793",
+   "82",
+   "845",
+   "60",
+   "80"
+  ],
+  "sentence": "What is missing: The specific percentage for August 2023 is not provided in the pages, so the overall change from August 2023 to March 2025 cannot be fully calculated.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "263_0",
+  "query_id": "263",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "299",
+   "302",
+   "298",
+   "301",
+   "321"
+  ],
+  "sentence": "In Bosnia and Herzegovina, 73% of domestic workers have permanent contracts, while in Serbia, 63% are in permanent contracts.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "263_1",
+  "query_id": "263",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "299",
+   "302",
+   "298",
+   "301",
+   "321"
+  ],
+  "sentence": "This is similar to the EU-27 average, where 82% of domestic workers have permanent contracts [p299][p321].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "263_2",
+  "query_id": "263",
+  "group": "contradicted",
+  "bucket": "text",
+  "pages": [
+   "299",
+   "302",
+   "298",
+   "301",
+   "321"
+  ],
+  "sentence": "Thus, most domestic workers in both Bosnia and Herzegovina and Serbia were indeed in permanent contracts in 2023, comparable to the EU-27 average.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "293_0",
+  "query_id": "293",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "866",
+   "762",
+   "691",
+   "763",
+   "75"
+  ],
+  "sentence": "The three sectors with the highest percentage of vacancies in 2023 are professional, scientific, and technical activities; information and communication; and construction, all of which had vacancy rates at or above 3% [p691].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "293_1",
+  "query_id": "293",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "866",
+   "762",
+   "691",
+   "763",
+   "75"
+  ],
+  "sentence": "Missing information: Specific percentage values for each sector's vacancy rate are not provided in the pages.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "3_0",
+  "query_id": "3",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "496",
+   "475",
+   "519",
+   "497",
+   "518"
+  ],
+  "sentence": "Germany, France, Spain, and Italy host disproportionately high numbers of low-educated EU movers, with low educational attainment surpassing the EU average of 30% [p497].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "3_1",
+  "query_id": "3",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "496",
+   "475",
+   "519",
+   "497",
+   "518"
+  ],
+  "sentence": "Conversely, Sweden, Luxembourg, Portugal, Denmark, and the Netherlands attract more highly educated EU movers than the EU average of 32% [p497].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "3_2",
+  "query_id": "3",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "496",
+   "475",
+   "519",
+   "497",
+   "518"
+  ],
+  "sentence": "Missing information includes specific percentages or detailed statistics for each country regarding the exact number of low-educated or highly educated movers.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "54_0",
+  "query_id": "54",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "884",
+   "906",
+   "887",
+   "874",
+   "873"
+  ],
+  "sentence": "Workers in AI-exposed occupations have a higher-than-average incidence of permanent employment, which is 4 percentage points higher than the EU average of 69.7% [p884].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "54_1",
+  "query_id": "54",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "884",
+   "906",
+   "887",
+   "874",
+   "873"
+  ],
+  "sentence": "However, the specific percentage of workers in highly digital occupations with permanent contracts is not provided in the pages.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "54_2",
+  "query_id": "54",
+  "group": "contradicted",
+  "bucket": "table",
+  "pages": [
+   "884",
+   "906",
+   "887",
+   "874",
+   "873"
+  ],
+  "sentence": "Thus, the comparison to the EU average for highly digital occupations is missing.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "95_0",
+  "query_id": "95",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "618",
+   "585",
+   "651",
+   "97",
+   "75"
+  ],
+  "sentence": "In 2023, the employment rate for individuals with tertiary education was 86.3%, while the employment rate for low-skilled workers (defined as those with less than primary and lower secondary education) was significantly lower, with a gap of 28.0 percentage points between high and low educational outcomes for individuals aged 25-64 [p618].",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ },
+ {
+  "claim_id": "95_1",
+  "query_id": "95",
+  "group": "contradicted",
+  "bucket": "chart",
+  "pages": [
+   "618",
+   "585",
+   "651",
+   "97",
+   "75"
+  ],
+  "sentence": "What is missing is the exact employment rate for low-skilled workers.",
+  "claim": null,
+  "label": null,
+  "page": null,
+  "quote": null,
+  "evidence_in": null
+ }
+]
