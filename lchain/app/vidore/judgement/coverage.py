@@ -82,3 +82,22 @@ if __name__ == "__main__":
                                "summary": {k: dict(v) for k, v in res.items()}, "rows": rows},
                               indent=1, ensure_ascii=False))
     print("\nsaved:", out)
+
+
+
+# python -m app.vidore.b4.coverage vidore_gen/b4_extract_labelled_claude-haiku-5-5_x1.jsonl
+
+
+
+# def hello():
+#     ext = sys.argv[1]
+#     ext_val = {r["query_id"]:q for r in map(json.loads, Path(ext).read_text().splitlines())}
+#     gold = {c for p in FROZEN for c in json.loads(p.read_text()) if c.get('claim') and c["label"] in ("supported", "contradicted", "no_evidence")}
+
+#     for g in gold:
+#         q, claim = g['query_id'], g["claim"]
+#         e = ext_val.get(q)
+
+#         cands = [c for c in e["claims"] if c["verifiable"]]
+
+#         best = max(((c, sim(text, c)) for c in cands), key=lambda x: x[1], default=("", 0.0))
