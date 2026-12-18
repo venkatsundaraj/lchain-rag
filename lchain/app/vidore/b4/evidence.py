@@ -18,6 +18,7 @@ lower than their supported originals.
 import hashlib, json, math, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from app.vidore.loader import Catalog
 
 GEN = Path("vidore_gen")
 FROZEN = {"human": GEN / "b4_claims_human_v2.json", "more": GEN / "b4_claims_human_more.json",
@@ -27,6 +28,7 @@ EXCL = GEN / "b4_claims_exclusions.json"
 PASS_SENTS, STRIDE, K = 3, 2, 5           # passage = 3 sentences, step 2; keep top 5
 K1, B = 1.5, 0.75                          # BM25 defaults
 QUOTE_MATCH = 0.8                          # share of quote tokens a passage must hold to count as a hit
+SCORING = "s2"                             # s1: quote inside one passage; s2: also counts passage + its neighbours
 STOP = set("a an the is are was were be been it its in on of to for with and or as that this by at from "
            "which their than more also has have had".split())
 
@@ -83,6 +85,10 @@ def run(text, claims):
     by_page = defaultdict(list)
     for p, psg, t in index: by_page[p].append((psg, t, Counter(t)))
 
+    def window(p, i):                       # passage i with the passages before and after it on the same page
+        ps = by_page[p]
+        return " ".join(ps[j][0] for j in range(max(i - 1, 0), min(i + 2, len(ps))))
+
     def bm25(q, t, tf):
         return sum(idf.get(w, 0) * tf[w] * (K1 + 1) / (tf[w] + K1 * (1 - B + B * len(t) / avgdl)) for w in q if w in tf)
 
@@ -94,11 +100,15 @@ def run(text, claims):
     out, res = [], defaultdict(Counter)
     for c in claims:
         q = toks(c["claim"])
-        scored = sorted(((bm25(q, t, tf), p, psg) for p in c["pages"] for psg, t, tf in by_page[p]), reverse=True)[:K]
-        hit_rank = next((i + 1 for i, (_, p, psg) in enumerate(scored) if p == c["page"] and holds(psg, c["quote"])), None)
+        scored = sorted(((bm25(q, t, tf), p, i, psg) for p in c["pages"] for i, (psg, t, tf) in enumerate(by_page[p])),
+                        reverse=True)[:K]
+        strict = next((r + 1 for r, (_, p, i, psg) in enumerate(scored) if p == c["page"] and holds(psg, c["quote"])), None)
+        hit_rank = next((r + 1 for r, (_, p, i, psg) in enumerate(scored)
+                         if p == c["page"] and holds(window(p, i), c["quote"])), None)
         cp = cited_page(c.get("sentence"))
         r = {"page@1": bool(scored) and scored[0][1] == c["page"],
              "quote@1": hit_rank == 1, "quote@3": bool(hit_rank and hit_rank <= 3), "quote@5": hit_rank is not None,
+             "s1_quote@3": bool(strict and strict <= 3),
              "cited_page_ok": cp == c["page"] if cp else None}
         for key in ("ALL", c["kind"], c["bucket"]):
             res[key]["n"] += 1
@@ -107,19 +117,22 @@ def run(text, claims):
             if r["cited_page_ok"] is not None: res[key]["cited_n"] += 1
         out.append({"claim_id": c["claim_id"], "kind": c["kind"], "label": c["label"], "bucket": c["bucket"],
                     "claim": c["claim"], "gold_page": c["page"], "gold_quote": c["quote"], "hit_rank": hit_rank,
-                    **r, "top": [{"page": p, "score": round(s, 3), "text": psg} for s, p, psg in scored]})
+                    "strict_rank": strict, **r,
+                    "top": [{"page": p, "passage_idx": i, "score": round(s, 3), "text": psg,
+                             "window": window(p, i)} for s, p, i, psg in scored]})
     return out, res
 
 
 def report(out, res):
-    cols = ["page@1", "quote@1", "quote@3", "quote@5"]
-    print(f"\n{'':16}{'n':>5}" + "".join(f"{c:>10}" for c in cols) + f"{'cited page ok':>16}")
+    cols = ["page@1", "s1_quote@3", "quote@1", "quote@3", "quote@5"]
+    print(f"\nscoring {SCORING}: quote@k counts passage + neighbours; s1_quote@3 = old strict score, for comparison")
+    print(f"\n{'':16}{'n':>5}" + "".join(f"{c:>12}" for c in cols) + f"{'cited page ok':>16}")
     for key in ["ALL", "supported", "natural_contra", "synthetic", "chart", "table", "text", "other"]:
         r = res.get(key)
         if not r: continue
         n = r["n"]
         cited = f"{r['cited_page_ok']}/{r['cited_n']}" if r["cited_n"] else "-"
-        print(f"{key:16}{n:>5}" + "".join(f"{r[c] / n:>10.0%}" for c in cols) + f"{cited:>16}")
+        print(f"{key:16}{n:>5}" + "".join(f"{r[c] / n:>12.0%}" for c in cols) + f"{cited:>16}")
     misses = [o for o in out if not o["quote@5"]]
     print(f"\nNOT IN TOP {K} ({len(misses)}):")
     for o in misses:
@@ -134,9 +147,12 @@ def main(cat):
     claims = load_claims()
     out, res = run(page_text(cat), claims)
     report(out, res)
-    path = GEN / f"b4_evidence_bm25_p{PASS_SENTS}s{STRIDE}_k{K}.json"
+    path = GEN / f"b4_evidence_bm25_p{PASS_SENTS}s{STRIDE}_k{K}_{SCORING}.json"   # new name: run-2 file is kept
     path.write_text(json.dumps({"config": {"passage_sents": PASS_SENTS, "stride": STRIDE, "k": K, "k1": K1, "b": B,
-                                           "quote_match": QUOTE_MATCH},
+                                           "quote_match": QUOTE_MATCH, "scoring": SCORING},
                                 "summary": {k: dict(v) for k, v in res.items()}, "rows": out},
                                indent=1, ensure_ascii=False))
     print("\nsaved:", path)
+if __name__ =="__main__":
+    cat = Catalog.load()
+    main(cat)
